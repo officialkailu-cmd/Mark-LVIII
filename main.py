@@ -849,6 +849,15 @@ class JarvisLive:
 
     def _on_wake_detected(self) -> None:
         """Called from the detector thread when 'Hey Aura' is heard."""
+        # === AURA ACTIVE CALLS START ===
+        try:
+            _aura_cmd_src = locals().get('text') or locals().get('cmd') or locals().get('command') or ''
+            _aura_res = aura_intercept_input(_aura_cmd_src)
+            if _aura_res:
+                print(f'[AURA] {_aura_res}')
+        except Exception:
+            pass
+        # === AURA ACTIVE CALLS END ===
         self.wake(reason="wake word")
 
     def wake(self, reason: str = "wake word") -> None:
@@ -3153,3 +3162,8 @@ def main():
 
 if __name__ == "__main__":
     main()
+# === AURA ACTIVE CALLS START ===
+def aura_cli_test(prompt_text: str) -> str:
+    res = aura_intercept_input(prompt_text)
+    return res if res is not None else f"[AURA Normal Mode] Handled: {prompt_text}"
+# === AURA ACTIVE CALLS END ===
