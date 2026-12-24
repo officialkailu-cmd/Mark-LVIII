@@ -1,0 +1,67 @@
+{
+ "goal": "Identify freelance presentation designer and presentation design agency job opportunities, contract roles, and relevant platforms.",
+ "language": "English",
+ "complete": "A comprehensive list of top freelance platforms and specialized job boards for presentation designers, accompanied by active/current freelance and contract presentation design job postings, client requirements, expected rates/compensation, and agency subcontractor opportunities.",
+ "subqs": [
+  {
+   "id": 1,
+   "q": "What are active freelance presentation designer job postings on major general and design-focused freelance job boards (e.g., Upwork, Freelancer, Contra, Dribbble, Behance)?",
+   "queries": [
+    "freelance presentation designer jobs",
+    "presentation designer contract job board dribbble",
+    "contra freelance presentation designer opportunities"
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  },
+  {
+   "id": 2,
+   "q": "What presentation design opportunities or contract roles are currently listed on mainstream remote career portals (e.g., We Work Remotely, Remote OK, Indeed, LinkedIn)?",
+   "queries": [
+    "remote freelance presentation designer jobs site:weworkremotely.com",
+    "freelance presentation specialist contract job postings",
+    "remote pitch deck designer freelance jobs"
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  },
+  {
+   "id": 3,
+   "q": "Which presentation design agencies and specialized studios regularly hire freelance presentation designers or creative contractors?",
+   "queries": [
+    "presentation design agency freelance careers",
+    "presentation design studio hire freelance designer",
+    "pitch deck design agency freelance contractor roles"
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  },
+  {
+   "id": 4,
+   "q": "What niche platforms or talent networks specialize specifically in presentation, PowerPoint, Keynote, and Google Slides designers (e.g., Toptal, Superside, SketchDeck)?",
+   "queries": [
+    "superside presentation designer freelance contractor",
+    "sketchdeck presentation designer jobs freelance",
+    "presentation design talent networks freelance"
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  }
+ ]
+}

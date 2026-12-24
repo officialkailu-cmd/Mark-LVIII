@@ -1,0 +1,37 @@
+{
+ "goal": "Find all open Presentation Designer job opportunities and compile them into an organized list.",
+ "language": "English",
+ "complete": "A comprehensive, organized list of currently open Presentation Designer job opportunities across LinkedIn, general web, Reddit, and other job boards, along with a note regarding local file creation.",
+ "subqs": [
+  {
+   "id": 1,
+   "q": "Find open Presentation Designer jobs on LinkedIn and major job boards",
+   "queries": [
+    "Presentation Designer job openings 2026",
+    "Presentation Designer hiring LinkedIn Remote",
+    "Pitch Deck Designer job listings"
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  },
+  {
+   "id": 2,
+   "q": "Search for Presentation Designer remote and freelance opportunities on Reddit and other platforms",
+   "queries": [
+    "site:reddit.com/r/forhire Presentation Designer",
+    "site:reddit.com/r/freelance_forhire Presentation Designer job",
+    "Presentation Designer job board remote"
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  }
+ ]
+}

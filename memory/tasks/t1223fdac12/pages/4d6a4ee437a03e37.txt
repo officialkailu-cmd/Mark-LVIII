@@ -1,0 +1,179 @@
+The top consulting firms, ranked by tier and explained plainly. An ex-Bain Senior Manager cuts through the prestige noise to show you who's who, what each tier actually does, and where to aim your application.
+Most candidates apply to every firm they have heard of and never decide which tier to target. The top consulting firms are McKinsey, BCG, and Bain, known as the Big 3 consulting firms or MBB, and they set the bar everyone else gets measured against. Below them you have the elite strategy boutiques like Oliver Wyman and Roland Berger, then the Big 4 professional-services giants, then a long tail of specialists. Which tier you target, and why, is the first real decision in a consulting job search.
+A target list built from every familiar firm tells the interviewer you have not decided what you want. A better list reflects the work, exit options, and interview difficulty at each tier.
+
+## Tier 1: The MBB firms
+McKinsey, BCG, and Bain are the three firms people mean when they say "top consulting." They get grouped together as MBB because they run the same basic method: hire the sharpest generalists out of elite schools, point them at the CEO's hardest problem, and charge enough that they had better be right. The work is strategy at the senior-leader level, the exits afterward are the best in consulting, and the case interviews are the hardest screens you will sit anywhere in the industry.
+I wrote a fuller breakdown of MBB as a category in the what is MBB consulting guide. Here is the short version of where the three firms differ.
+Firm
+HQ
+Offices
+Known for
+Interview style
+Culture feel
+McKinsey
+New York
+130+
+Structured frameworks, public sector, operations scale
+Interviewer-led PEI + case
+Rigorous, hierarchical
+BCG
+Boston
+90+
+New ideas, digital, BCG matrix, academic influence
+Candidate-led case + online assessment
+Intellectual, collaborative
+Bain
+Boston
+65+
+Private equity, results-orientation, culture
+Candidate-led case + fit detailed
+Tight-knit, team-first
+Pay sits at the top of the market. In the US, undergrad associates start near $110,000 to $112,000. Post-MBA consultants come in around $190,000 to $192,000 base, with performance bonuses stacked on top, and partners clear over a million in total compensation. The full picture is in the MBB salary guide .
+Acceptance rates are in the low single digits, usually cited at 1% to 3% of applicants who end up with an offer. Almost all of that cut happens in two places: the resume screen and the case interview. If MBB is your target, case prep is the one investment that clearly moves your odds.
+
+## Tier 2: Elite strategy boutiques
+Below MBB and above the Big 4 sits a band of strategy boutiques that do comparable work on a smaller footprint. The talent is strong, the clients are Fortune 500, and in a lot of sectors the exits are almost as good as MBB. What you give up is scale: smaller offices, a narrower sector focus, and occasionally more niche work than you bargained for.
+Two names at the top of this tier are worth calling out. Oliver Wyman is the gold standard for financial-services strategy. Roland Berger is the strongest European-headquartered strategy firm, especially if you want industrial and automotive clients. EY-Parthenon technically lives inside the Big 4 as EY's strategy arm, but in practice it behaves like a Tier 2 boutique, and Strategy& is the same story inside PwC.
+Firm
+Best known for
+Typical client
+Relative prestige
+Oliver Wyman
+Financial services, insurance, aviation
+Banks, insurers, airlines
+Top of Tier 2
+Roland Berger
+European industrial and automotive strategy
+European corporates, PE
+Top of Tier 2 (Europe)
+A.T. Kearney
+Operations, procurement, supply chain
+Industrials, consumer goods
+Strong Tier 2
+L.E.K. Consulting
+Healthcare, life sciences, consumer, PE due diligence
+PE funds, healthcare orgs
+Strong Tier 2
+EY-Parthenon
+Strategy inside a Big 4 umbrella
+Corporate and PE
+High Tier 2
+Strategy& (PwC)
+Strategy inside a Big 4 umbrella
+Corporate and PE
+High Tier 2
+The boutique tier is the smarter target for a lot of people, and most realize it too late. If you know you want private equity due diligence, L.E.K. will get you further, faster, than a generalist seat at a lower-ranked shop. If you want European industrial clients, Roland Berger beats applying to McKinsey Frankfurt and hoping for the right staffing. Once you know your sector, the boutique that fits is usually easy to spot.
+Interviews at the Tier 2 boutiques almost always include a case, though the format wanders from firm to firm, and some run a looser conversation than MBB does. The prep overlaps heavily with MBB prep, and strong MBB prep carries over cleanly. For more on how the boutiques stack up against the Big 3, read the Big 3 vs Big 4 guide .
+
+## Tier 3: The Big 4
+Deloitte, PwC, EY, and KPMG are the Big 4 consulting firms , the professional-services giants that do audit, tax, and advisory, with consulting as one slice of a much bigger business. They are the largest consulting organizations on the planet by headcount. Scale is the draw, and it is also the thing to watch.
+The work inside Big 4 consulting is wider than MBB and a lot more implementation-heavy. You are less likely to be drafting the CEO's growth strategy and more likely to be running a technology transformation, advising on a regulatory response, or building the model for a merger. It is different work, and plenty of people prefer hands-on delivery to the pure-strategy world.
+Firm
+Consulting arm
+Best known for
+Entry-level US base
+Deloitte
+Deloitte Consulting
+Technology, government, financial services
+~$80,000 to $95,000
+PwC
+PwC Advisory + Strategy&
+Risk, deals, digital; strategy via Strategy&
+~$75,000 to $90,000
+EY
+EY Consulting + EY-Parthenon
+Risk, tech consulting; strategy via EY-Parthenon
+~$75,000 to $90,000
+KPMG
+KPMG Advisory
+Risk, deal advisory, financial services
+~$70,000 to $85,000
+Pay at the Big 4 runs below MBB but holds its own against other professional-services careers. The real gap opens up later. MBB partners clear over a million in total comp, while Big 4 partners do well but top out lower. If you are optimizing for the widest set of exits out of consulting, MBB wins. If you are optimizing for a solid career with more balance and less pressure to chase the right city, Big 4 is a perfectly legitimate choice. The Big 4 consulting firms guide goes through each one in detail.
+Big 4 interview processes are far less uniform than MBB. Some roles run a full case, many don't, and behavioral and technical screens show up all over the place. Programs like Deloitte Discovery and the EY early-career tracks exist for exactly one reason: to funnel strong students into the pipeline before graduation, the same way MBB uses its pre-internship programs.
+
+## Specialist and niche boutiques
+Past the three tiers, there is a big, scattered set of specialist boutiques built around one sector or one function. They are smaller and more niche, and for the right person they are the best place to go deep in a field you already care about.
+A few worth knowing by category.
+Healthcare and life sciences: Huron Consulting, Guidehouse, and Navigant (now part of Guidehouse) go deep on hospital operations and payer-provider strategy. If you already know you want to spend your career in healthcare, these firms give you a density of exposure that a generalist firm can't match.
+Government and defense: Booz Allen Hamilton owns the US government and defense space, with Leidos and SAIC running large federal practices of their own. The feel is a long way from corporate strategy, but the analytical rigor transfers.
+Economic and litigation: Cornerstone Research and Analysis Group are the go-to shops for litigation and economic consulting, and they pull heavily from top economics PhD programs. The work is expert-witness support and economic modeling rather than strategy delivery.
+Technology: West Monroe, Slalom, and Protiviti sit on the seam between strategy and technology. If you would rather be closer to building and shipping than to pure advisory, these firms run more hands-on engagements. For a company-specific look, the West Monroe case interview guide walks through their format.
+The specialist tier rewards people who already have a clear sector thesis. If you don't have one yet, the generalist MBB or Tier 2 route buys you optionality first and lets you specialize later, once you know what you like.
+
+## The full tier map at a glance
+Tier
+Firms
+Work type
+Exit prestige
+Entry difficulty
+1: MBB
+McKinsey, BCG, Bain
+Pure strategy, CEO-level
+Highest
+Very hard
+2: Elite boutiques
+Oliver Wyman, Roland Berger, A.T. Kearney, L.E.K., EY-Parthenon, Strategy&
+Strategy, some sector specialization
+High
+Hard
+3: Big 4
+Deloitte, PwC, EY, KPMG
+Technology, risk, deals, advisory
+Good
+Moderate
+Specialist
+West Monroe, Huron, Booz Allen, Analysis Group, etc.
+Sector or function depth
+Sector-specific
+Varies
+
+## How to choose the right firm to target
+Most candidates try to target everything and end up landing nowhere. This is the cleaner way to decide where to focus.
+Start with your exit goal. If you want PE, venture, or a Fortune 500 strategy role within a few years, MBB opens the widest set of doors. If you want to build deep sector expertise and stay in consulting longer, a Tier 2 boutique in your sector is a stronger foundation. If you want implementation, project management, and a more predictable life, Big 4 makes sense and pays well for it.
+Assess your case interview readiness. MBB cases are hard, and not everyone should be prepping for them out of the gate. If you are eight weeks from a recruiting cycle with no case prep behind you, Tier 2 and Big 4 aren't consolation prizes. They are the right use of your time. Win those, get inside consulting, and MBB becomes a lateral move a year later.
+Check the office, not just the firm name. A McKinsey Houston office and a McKinsey Seoul office share a logo and almost nothing else about the day-to-day. Geography drives your staffing, your culture, and whether you are actually a fit. A Tier 2 firm that dominates a sector in one city can be a better platform than a Big 3 office where you are one associate among three hundred.
+Research who actually hires from your school. MBB recruits hard off a target school list. If your school isn't on it, breaking in takes more work, networking counts for more, and Tier 2 is often the more efficient door. Go on LinkedIn and find the alumni who landed at each firm. That is the fastest way to see whether a door is really open before you pour months into prep.
+Whatever tier you aim at, the case interview is the gate at every strategy firm, and the skill barely changes: structure the problem, run clean math, and drive to a recommendation. Interviewers judge how you think, so that is where to spend your prep time. If you are still getting your bearings on the industry itself, start with the what is consulting guide.
+
+## Read this next:
+- What Is MBB Consulting? McKinsey, BCG, and Bain Explained
+- Big 3 vs Big 4 Consulting: What Actually Differs
+- The Big 4 Consulting Firms: Deloitte, PwC, EY, KPMG
+- Boutique Consulting Firms: When the Specialist Beats the Brand
+- McKinsey vs BCG vs Bain culture
+
+## Frequently asked questions
+
+## What are the top consulting firms in the world?
+The top consulting firms are McKinsey, BCG, and Bain, known together as MBB. They are the most selective, the best paid, and carry the strongest brand in strategy consulting. Below them sit elite boutiques like Oliver Wyman, Roland Berger, and L.E.K., followed by the Big 4 professional-services firms: Deloitte, PwC, EY, and KPMG.
+
+## What is the number one consulting firm?
+McKinsey is the most widely cited as the top consulting firm by brand recognition, revenue, and alumni network. BCG and Bain compete at the same tier and are arguably harder to get into in some regions. The honest answer is that all three MBB firms are effectively tied at the top. The difference between them is culture and interview format, not a useful prestige gap.
+
+## Is Big 4 consulting as good as MBB?
+For pure-strategy work and exit prestige, MBB is ahead. For technology consulting, risk, deals, and a broader set of career paths, Big 4 is a strong career in its own right. The comparison depends on what you want to do. If you want to advise a CEO on market entry, MBB is the better platform. If you want to run a large-scale digital transformation or work in government advisory, Big 4 is often the better fit.
+
+## What are the Big 3 consulting firms?
+The Big 3 consulting firms are McKinsey, BCG, and Bain. They are also called MBB. These three sit above all other strategy consulting firms in prestige, selectivity, and pay. They aren't the largest consulting firms by headcount (that is Deloitte or Accenture). But they are the most competitive to enter and the most recognized for strategy work.
+
+## What is a Tier 2 consulting firm?
+Tier 2 consulting firms are elite strategy boutiques that operate below MBB but above the Big 4. They include Oliver Wyman, Roland Berger, A.T. Kearney, L.E.K. Consulting, EY-Parthenon, and Strategy&. The work is serious strategy consulting, the clients are major corporations, and the exit options are strong. They are often the smarter target for candidates with a clear sector focus.
+
+## How hard is it to get into a top consulting firm?
+MBB acceptance rates run around 1% to 3% of applicants. The case interview is the main gate, and it requires dedicated preparation. Tier 2 boutiques are also selective but vary more by firm and region. Big 4 consulting is more accessible at the application stage, with less uniform case-interview requirements. At every tier, preparation is the variable that moves your odds.
+
+## Which consulting firm pays the most?
+MBB firms pay the most in consulting. Post-MBA consultants at McKinsey , BCG, and Bain earn $190,000 to $192,000 base in the US, with bonuses that can push total compensation well above that. Partners clear over a million in total comp. Tier 2 boutiques pay close to MBB at the junior level in many cases. Big 4 runs lower, with entry-level consultants usually in the $75,000 to $95,000 base range depending on firm and location.
+
+## Is there a Big 4 in consulting?
+Yes. The Big 4 are Deloitte, PwC, EY, and KPMG, which this guide treats as Tier 3. They are professional-services firms that do audit, tax, and advisory, with consulting as one slice of a bigger business. The work leans more toward technology, risk, deals, and implementation than pure strategy.
+
+## Is the Big 3 better than the Big 4?
+For pure-strategy work and exit prestige, yes. MBB pays more and is more selective, with acceptance rates of about 1% to 3%. The Big 4 offer a broader set of work, including technology and government advisory, and often a more predictable life. Which is better depends on your exit goal and your case-interview readiness.
+
+## Which Big 3 consulting firm pays the most?
+None pays much more than the others. Post-MBA consultants at McKinsey, BCG, and Bain all earn $190,000 to $192,000 base in the US, with bonuses on top, and partners clear over a million in total compensation. Pick among the three on culture, office, and interview format rather than pay.
+Ashwin is an ex-Bain Senior Manager who has coached 500+ candidates into McKinsey, BCG, and Bain. He coaches candidates one to one through Elite Coaching.
+
+## Keep reading

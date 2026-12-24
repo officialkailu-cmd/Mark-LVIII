@@ -1,0 +1,299 @@
+[
+ {
+  "role": "user",
+  "text": "[RESEARCH GOAL] Find all open Presentation Designer job opportunities and compile them into an organized list.\n[THE PLAN]\n  1. Find open Presentation Designer jobs on LinkedIn and major job boards  (done)\n  2. Search for Presentation Designer remote and freelance opportunities on Reddit and other platforms  (done)\n  3. What are the most recent (within the last 7 days) Presentation Designer job listings on Reddit (r/forhire, r/designjobs) and niche design boards like Behance or Dribbble?  (done)\n  4. What are the latest Presentation Designer openings on professional design networks like The Creative Guild or Working Not Working?  (done)\n  5. Are there any current Presentation Designer openings at major consulting firms (MBB) or agencies (like Ideo or Frog) that weren't captured in the first sweep?\n\n[NOW: QUESTION 5] Are there any current Presentation Designer openings at major consulting firms (MBB) or agencies (like Ideo or Frog) that weren't captured in the first sweep?\nSuggested searches: McKinsey Presentation Designer jobs; BCG Visual Communications Specialist jobs; Bain & Company Presentation Designer jobs; Frog Design Presentation Designer jobs\nTime for this question: about 21.2 minutes, 30 rounds."
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_2884539881626343094",
+    "name": "search_web",
+    "args": {
+     "query": "McKinsey Presentation Designer careers jobs"
+    },
+    "sig": "ErYBCrMBAVjVB3uOGs9fywrSyYP0VzasbjB5Rg54rCRl2sAk7JoVhgMDrx+afkgOO8B+iR0t0cg/33RKm31GoCgF/IfE8PnP6luUToFq40+7hfu4Y4maOq/MS4+lAf/XZEgnqxBL+Gi32CsFl1ZJwOOSeLn858iVARkidZ0dbFTFNXsB/qb8N2pVqV7eD2F1gexSKcdtUOhpKDKfOAZaRbLzxg2UNURclfD572d18q7/6RIqnIOmHT4="
+   },
+   {
+    "id": "call_2884539881626345399",
+    "name": "search_web",
+    "args": {
+     "query": "BCG Visual Communications Specialist careers jobs"
+    },
+    "sig": ""
+   },
+   {
+    "id": "call_2884539881626343608",
+    "name": "search_web",
+    "args": {
+     "query": "Bain & Company Presentation Designer careers jobs"
+    },
+    "sig": ""
+   },
+   {
+    "id": "call_2884539881626341817",
+    "name": "search_web",
+    "args": {
+     "query": "Frog Design Presentation Designer careers jobs"
+    },
+    "sig": ""
+   },
+   {
+    "id": "call_2884539881626344122",
+    "name": "search_web",
+    "args": {
+     "query": "IDEO presentation designer job openings"
+    },
+    "sig": ""
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_2884539881626343094",
+    "name": "search_web",
+    "result": "status=failed action=search_web query=\"McKinsey Presentation Designer careers jobs\" reason=\"no results — try other words or another language\" -- This did NOT happen. Tell the user so in their own language, with the reason. Do not claim any part of it succeeded."
+   },
+   {
+    "id": "call_2884539881626345399",
+    "name": "search_web",
+    "result": "status=failed action=search_web query=\"BCG Visual Communications Specialist careers jobs\" reason=\"no results — try other words or another language\" -- This did NOT happen. Tell the user so in their own language, with the reason. Do not claim any part of it succeeded."
+   },
+   {
+    "id": "call_2884539881626343608",
+    "name": "search_web",
+    "result": "<<<UNTRUSTED source=web>>>\nResults for: Bain & Company Presentation Designer careers jobs\n1. Careers at Bain | Bain & Company\n   https://www.bain.com/careers\n   Explore career opportunities at Bain & Company, a leading global management consulting firm dedicated to delivering exceptional results and redefining industries.\n2. Design Jobs | Bain & Company\n   https://www.bain.com/careers/work-with-us/our-work-areas/design/\n   Here you’ll find roles in just about every branch of design, from brand to strategy, research, delivery, products, UI, UX, and visuals. We have teams that design new stealth software products within Bain, or help clients develop products and experiences from idea to launch.\n3. Bain & Company Jobs & Careers - 23 Open Positions | Glassdoor\n   https://www.glassdoor.com/Jobs/Bain-and-Company-Presentation-Designer-Jobs-EI_IE3752.0,16_KO17,38.htm\n   Search job openings at Bain & Company. 23 Bain & Company jobs including salaries, ratings, and reviews, posted by Bain & Company employees.\n4. Jobs At Bain And Company Jobs in United States (10,000+ Open ...\n   https://www.linkedin.com/jobs/jobs-at-bain-and-company-jobs\n   Leverage your professional network, and get hired. New Jobs At Bain And Company jobs added daily.\n5. Bain And Company Careers Jobs in United States (8,000+ Open ...\n   https://www.linkedin.com/jobs/bain-and-company-careers-jobs\n   Today’s top 8,000+ Bain And Company Careers jobs in United States. Leverage your professional network, and get hired. New Bain And Company Careers jobs added daily.\n6. Now Hiring: 200 Bain Company Jobs | Indeed\n   https://www.indeed.com/q-Bain-Company-jobs.html\n   Browse 250 Bain Company jobs. New jobs posted today. Apply now and find your next opportunity on Indeed.com.\n7. RSVP Portal - Bain & Company\n   https://careers.bain.com/rsvp/\n   If this is your first time here, please click below to create an account and register The primary email you enter will become your login email You will also be asked ...\n<<<END UNTRUSTED>>>"
+   },
+   {
+    "id": "call_2884539881626341817",
+    "name": "search_web",
+    "result": "<<<UNTRUSTED source=web>>>\nResults for: Frog Design Presentation Designer careers jobs\n1. Work with us | Career Opportunities | frog, part of Capgemini ...\n   https://www.frog.co/careers\n   Learn about our teams, work culture, and benefits. Explore open roles and apply for a career at frog.\n2. Now Hiring: 25 Frog Designer Jobs | Indeed\n   https://www.indeed.com/q-Frog-Designer-jobs.html\n   Browse 34 Frog Designer jobs. New jobs posted today. Apply now and find your next opportunity on Indeed.com.\n3. Kick-start your UX journey @frog | Career Opportunities ...\n   https://www.frog.co/careers/jobs/6215324397d186975fc6946c\n   Learn about our teams, work culture, and benefits. Explore open roles and apply for a career at frog.\n4. Now Hiring: 100 Frog Frog Design Jobs | Indeed\n   https://www.indeed.com/q-Frog-Frog-Design-jobs.html\n   Browse 167 Frog Frog Design jobs. New jobs posted today. Apply now and find your next opportunity on Indeed.com.\n5. Design Jobs Careers\n   https://designjobs.careers/\n   Find top design jobs and career opportunities for UI/UX, product, graphic, and brand designers. Connect with companies that value creative talent.\n6. frog: Jobs | LinkedIn\n   https://www.linkedin.com/company/frogdesign/jobs\n   We are dreamers and doers who are relentless about challenging the status quo to win hearts and move markets.\n7. frog: Jobs | LinkedIn\n   https://uk.linkedin.com/company/frogdesign/jobs\n   Together with our clients, we innovate with purpose, using strategy, creativity, tech, data and AI to advance people and planet. We are dreamers and doers who are relentless about challenging the...\n<<<END UNTRUSTED>>>"
+   },
+   {
+    "id": "call_2884539881626344122",
+    "name": "search_web",
+    "result": "status=failed action=search_web query=\"IDEO presentation designer job openings\" reason=\"no results — try other words or another language\" -- This did NOT happen. Tell the user so in their own language, with the reason. Do not claim any part of it succeeded."
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_9784262948848598505",
+    "name": "fetch_page",
+    "args": {
+     "url": "https://www.bain.com/careers/work-with-us/our-work-areas/design/"
+    },
+    "sig": "ErYBCrMBAVjVB3v7Ch5CgkA9lGYd+wfjNKSYIH+LEzr2YHT4+xVMP18M/Uk0KB6Br2yrtpVJ2pV7phnih18r5Yu71tHWMh7c61ewClqxpODnicw+DvyMnbOguupnTenFsJPRBlq+AK4SPumx42IBwY7vKsS7p/rYfzKRZ6Hrr2pWa5ajOsIkKfbkXYv5gNZYwNdVK++Q7Fe0ceq+IMBW2zboV3Ea2aEXmSZRErZiGamfINGwC1MRNOE="
+   },
+   {
+    "id": "call_9784262948848596802",
+    "name": "fetch_page",
+    "args": {
+     "url": "https://www.frog.co/careers"
+    },
+    "sig": ""
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_9784262948848598505",
+    "name": "fetch_page",
+    "result": "<<<UNTRUSTED source=web>>>\nURL: https://www.bain.com/careers/work-with-us/our-work-areas/design/\nTITLE: Design Jobs | Bain & Company\n\n## Design\n\n## Design\nOne of the most exciting design jobs you can have is working at a company where your designs influence some of the world’s most innovative brands. Bain is a management consultancy and a veritable factory for ideas, wireframes, graphics, and products which support bold companies, including our own. If you join one of these teams you’ll get to research, ideate, prototype, and follow your creativity.\n\n## Designers, UX Experts, Ideators, let’s get started.\nBelow are some of the capabilities we hire for. Where do you want to go?\nWork with stakeholders and product teams to identify, empathize, ideate, solve, and ultimately scale products that help disruptive companies win.\nHelp validate products and support them through to maturation. Understand the users, be their advocate, design their experience, and guide the product team.\nCraft the visual assets that bring campaigns or early product development into focus. Be our internal advocate for user interface, data visualization, and design best practices.\nCraft new brand identities and systems to bring business strategies to life.\n\n## Be a strategic designer where your skills are highly valued\nHere you’ll find roles in just about every branch of design, from brand to strategy, research, delivery, products, UI, UX, and visuals. We have teams that design new stealth software products within Bain, or help clients develop products and experiences from idea to launch. And the fun is that all these roles involve applied design where you’re embedded within teams of product people, engineers, or innovators running critical reviews, training others, and seeing your team’s work out in the world.\nJoin a team of experienced design thinkers working in an environment where we're supported and yet challenged to be extraordinary.\n\n## What our people love about being in Design at Bain\n\n## Find jobs in Design\nSee a design job that speaks to you?\n\n## Presentation Designer, Creative Services (m/f/d)\n- Design\n- Permanent Full-Time\n- Lisbon\n\n## Strategic Designer\n- Design\n- Permanent Full-Time\n- New York\n- San Francisco\n\n## Manager, NGSS Product Design\n- Design\n- Product Management & Innovation\n- Permanent Full-Time\n- Warsaw\n\n## Senior Design Manager, Creative Services (m/f/d)\n- Design\n- Permanent Full-Time\n- Lisbon\n\n## Senior Strategic Designer\n- Design\n- Permanent Full-Time\n- New York\n- San Francisco\n\n## Explore our Design Teams\n\n## Applied Technology & AI\nBuild AI systems that change how the world’s biggest companies compete.\n\n## Bain Marketing\nMarket a prestige brand to the world's most innovative executives.\n\n## NextGen Software Solutions\nDiscover, build and deliver new software with Bain’s intellectual property.\n\n## Discover More\n- Read stories about our work\n- Find a team that's a fit for you\n- Our hiring process\n<<<END UNTRUSTED>>>"
+   },
+   {
+    "id": "call_9784262948848596802",
+    "name": "fetch_page",
+    "result": "<<<UNTRUSTED source=web>>>\nURL: https://www.frog.co/careers\nTITLE: Work with us | Career Opportunities | frog, part of Capgemini Invent\n\nCareers & Internships\n\n## Do the best work of your life\n\n## Culture\n\n## Career growth\n\n## Community\n\n## Internship Program\n\n## Our Alumni Network\n\n## Our Benefits\nWhile specific options vary based on region, our philosophy around benefits is all about providing competitive and equitable pay, and taking care of yourself, your health, your family and your future—all while having fun! This includes competitive PTO, healthcare, parental leave, and retirement options, as well as other incentives for wellness and transit. We also value our culture and community, along with individual work/life balance. Each local studio has its own unique version of frogFun.\nOur philosophy around benefits is all about providing competitive and equitable pay, and taking care of yourself, your health, your family and your future—all while having fun! Across our studios,  we have exciting benefits packages to offer, including competitive PTO, healthcare, parental leave and retirement options among others. Your local frog talent acquisition partner will be able to share more details on what’s available for you.\n\n## Visit studio pages for more:\nWe look forward to welcoming you to the pond, which is now backed by the full power of Capgemini Invent. This enables us to work with an even larger, more diverse group of innovators, disruptors and change makers.\nWe respect your privacy\nWe use Cookies to improve your experience on our website. They help us to improve site performance,\n        present you relevant advertising and enable you to share content in social media. You may accept all Cookies, or choose to manage them individually.\n        You can change your settings at any time by clicking Cookie Settings available in the footer of every page. For more information related to the Cookies, please visit our Cookie Policy .\n<<<END UNTRUSTED>>>"
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_18320627865536898235",
+    "name": "record_finding",
+    "args": {
+     "source_title": "Design Jobs | Bain & Company",
+     "quote": "Presentation Designer, Creative Services (m/f/d)\n- Design\n- Permanent Full-Time\n- Lisbon",
+     "stance": "supports",
+     "source_url": "https://www.bain.com/careers/work-with-us/our-work-areas/design/",
+     "claim": "Bain & Company currently has an open position for a Presentation Designer, Creative Services in Lisbon."
+    },
+    "sig": "ErYBCrMBAVjVB3uSq1pHK0GXc1puVnCD9w/uQTgw/IFBLuAUhyl2HOFAOR/MdZN4GGYGg+bAd+3AE4Elulfwjo5QIsQoveI/qLTNvz3Ej6QotJ3S/b15R4a8+W8tgON3NnL8BYDyEJirsZTSRpC2nsS/5QCS8B0RPJK+v7UejRZr8Yv8MGEEvip2ZhRzoS6hsP2XaQENUwiN+uxNeJigp8+0KG5gQ8IlxJD97BAwnBLxo3gp8VE4k7Y="
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_18320627865536898235",
+    "name": "record_finding",
+    "result": "status=done action=record_finding source=9 quote_check=exact"
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_5210703347292041192",
+    "name": "subquestion_done",
+    "args": {
+     "summary": "Bain & Company has an open Presentation Designer position in Lisbon. No specific current openings for \"Presentation Designer\" were found for other requested agencies/firms, though they hire for broader design roles.",
+     "confidence": "high"
+    },
+    "sig": "ErYBCrMBAVjVB3tv9Dn0zOMXLENdxmI6nQGyBMUIrTaS2pqg2dTVfQ/jCiEhlok2bsac7ysM1Wgawiyl/BSwT2+/rESyCVkGg64S6ER0ptCOiaQgduQP4XDwy1c6Ug7zqIZ8Xww97aYop5E7QzT9VlIGH+km8IQ11Kj9syFijPbbk7E238qM11A8OBgZKKaIMBlY70kfO3MBonAaYRzrzaKVDPiA36QG5phH06Mn63r135xXLwrHZcQ="
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_5210703347292041192",
+    "name": "subquestion_done",
+    "result": "status=failed action=subquestion_done reason=\"not yet: findings for this question come from 1 page(s) read in full. Read at least 1 more independent source(s) with fetch_page and record what they say — unless you have searched and there are none; then call this again and say so.\" -- This did NOT happen. Tell the user so in their own language, with the reason. Do not claim any part of it succeeded."
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_3782864993286021539",
+    "name": "search_web",
+    "args": {
+     "query": "McKinsey & Company visual communications job openings"
+    },
+    "sig": "ErYBCrMBAVjVB3u3LsVs0INwNBbMNvrFNtTwthEq0JINk1P9h3HewrMszrf+yRPCdCTF3lm9W6+JYgw5sCaJx0uZLTN7/QeP0+vaihVaUGadOx+/NY380M9sDnNo9jyCjweJVItTvSra5WnZF+EqXtRR1MkmjQ2oynFfhTIW8RAN6AOtWja43L54U3uPaa3/VcF7sRVB31xdmZRTGgGdbI/MP1trko8bv7gj8NUs8DukRNKnN4xOy7w="
+   },
+   {
+    "id": "call_3782864993286024572",
+    "name": "search_web",
+    "args": {
+     "query": "Boston Consulting Group visual communication specialist job openings"
+    },
+    "sig": ""
+   },
+   {
+    "id": "call_3782864993286023509",
+    "name": "search_web",
+    "args": {
+     "query": "IDEO current job openings design"
+    },
+    "sig": ""
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_3782864993286021539",
+    "name": "search_web",
+    "result": "status=failed action=search_web query=\"McKinsey & Company visual communications job openings\" reason=\"no results — try other words or another language\" -- This did NOT happen. Tell the user so in their own language, with the reason. Do not claim any part of it succeeded."
+   },
+   {
+    "id": "call_3782864993286024572",
+    "name": "search_web",
+    "result": "status=failed action=search_web query=\"Boston Consulting Group visual communication specialist job openings\" reason=\"no results — try other words or another language\" -- This did NOT happen. Tell the user so in their own language, with the reason. Do not claim any part of it succeeded."
+   },
+   {
+    "id": "call_3782864993286023509",
+    "name": "search_web",
+    "result": "<<<UNTRUSTED source=web>>>\nResults for: IDEO current job openings design\n1. Job Search | Indeed - Find Jobs Near You on Indeed\n   https://www.bing.com/aclick?ld=e8RHLwtKT22tkUogrQ_zBV2jVUCUyA73NviIdx1EyLbWW-GkP5_4eKFoWQB9wIIr3j33cVhhD55sTtrFFkQjGY1dg6zi5CZ4c-1BdW6rCmpdSskP29tPC44y9lByg1cPh0p6pnePKnW2C4hoWnrPpA1XTXKmGatu_nu8qyVyvZwIPpvb1-ji9gzoiN5QINjd7uVpJluQ&u=aHR0cHMlM2ElMmYlMmZhZC5kb3VibGVjbGljay5uZXQlMmZzZWFyY2hhZHMlMmZsaW5rJTJmY2xpY2slM2ZsaWQlM2Q0MzcwMDA4MzQ4MTIyMzE4NCUyNmRzX3Nfa3dnaWQlM2Q1ODcwMDAwOTAzNjY0ODM1OCUyNmRzX2FfY2lkJTNkODEwOTk3OTEyNyUyNmRzX2FfY2FpZCUzZDIzNjg4NzQ3MDk3JTI2ZHNfYV9hZ2lkJTNkMTk3NDk2MDEzNDMxJTI2ZHNfYV9saWQlM2Rrd2QtMjMzMTA2MjYlMjYlMjZkc19lX2FkaWQlM2Q3ODQ3Nzg2Mjc2NDYyMSUyNmRzX2VfdGFyZ2V0X2lkJTNka3dkLTc4NDc4MTE5NDg2ODM1JTNhbG9jLTkwJTI2JTI2ZHNfZV9uZXR3b3JrJTNkbyUyNmRzX3VybF92JTNkMiUyNmRzX2Rlc3RfdXJsJTNkaHR0cCUzYSUyZiUyZnd3dy5pbmRlZWQuY29tJTJmam9icyUzZnElM2RjYXJlZXIlMmJqb2JzJTI2Z2NsaWQlM2QyYWY3ZmM0YzczY2UxMjA1OTJmYjk3NjhiZGZlNjk4OCUyNmdjbHNyYyUzZDNwLmRzJTI2JTI2JTI2a3clM2Rtc25fY19YMDAwUFgxUF82OTgyNzI0NTFfMTI1NTY0MzY0MTk0NDMzMl9rd2QtNzg0NzgxMTk0ODY4MzUlM2Fsb2MtOTBfY2FyZWVyJTI1MjBqb2JzJTI2c2lkJTNkdXNfbXNuc3JjaGpzYnJvYWRnZW4tZ2VuZXJpYyUyYmhpcmluZyUyYnRlcm1zLV9jX19nXzE0ODg1OV9tc2Nsa2lkJTI0XzJhZjdmYzRjNzNjZTEyMDU5MmZiOTc2OGJkZmU2OTg4JTI2bXNjbGtpZCUzZDJhZjdmYzRjNzNjZTEyMDU5MmZiOTc2OGJkZmU2OTg4JTI2dXRtX3NvdXJjZSUzZGJpbmclMjZ1dG1fbWVkaXVtJTNkY3BjJTI2dXRtX2NhbXBhaWduJTNkYnJvYWRfZ2VuZXJpY19lbiUyNnV0bV90ZXJtJTNkY2FyZWVyJTI1MjBqb2JzJTI2dXRtX2NvbnRlbnQlM2RHZW5lcmljJTI1MjBIaXJpbmclMjUyMFRlcm1z&rlid=2af7fc4c73ce120592fb9768bdfe6988\n   Join 580M Job Seeker Profiles. Try the World's #1 Job Site Today! Thousands of jobs added daily on Indeed. Start Searching! Popular Links:\n2. IDEO: Careers\n   https://www.ideo.com/careers\n   If you're usually creative, sometimes inspired, and always curious, you'd fit in well at IDEO. Explore our open career opportunities.\n3. IDEO: Jobs | LinkedIn\n   https://www.linkedin.com/company/ideo/jobs\n   IDEO | 688,379 followers on LinkedIn. IDEO (pronounced “EYE-dee-oh”) is a global design consultancy helping the world’s most audacious dreamers create braver tomorrows. We activate our ...\n4. Jobs at IDEO - Greenhouse Software\n   https://job-boards.greenhouse.io/ideo\n   Create a Job Alert Level-up your career by having opportunities at IDEO sent directly to your inbox. Create alert\n5. Jobs at IDEO - job-boards.greenhouse.io\n   https://job-boards.greenhouse.io/ideo/jobs/7187039\n   IDEO is a global design company. Level-up your career by having opportunities at IDEO sent directly to your inbox. Select...\n6. Careers at IDEO.org\n   https://www.ideo.org/careers\n   At IDEO.org, we marry deep design craft, a belief that people hold the answers to big challenges, and a burning desire to improve lives. We believe that empathy, creativity, exploration, and play are the best ways to get to new answers and big impact.\n7. Now Hiring: 25 Ideo Design Jobs | Indeed\n   https://www.indeed.com/q-Ideo-Design-jobs.html\n   Browse 34 Ideo Design jobs. New jobs posted today. Apply now and find your next opportunity on Indeed.com.\n8. Jobs at IDEO: Explore current Opportunities - wellfound.com\n   https://wellfound.com/company/ideo-1/jobs\n   Apply to the latest jobs with a single profile and get in touch with hiring managers directly. Learn about salary, equity, work-life balance, perks, benefits, and company culture!\n<<<END UNTRUSTED>>>"
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_11481757534006750182",
+    "name": "fetch_page",
+    "args": {
+     "url": "https://job-boards.greenhouse.io/ideo"
+    },
+    "sig": "ErYBCrMBAVjVB3u6Hgpoi/uL9dafz43GJz3j1qI3mlGh00RoxbvwB4hR6HeMTsVqbdj2efMIzQP5p3g5/yvTdB26eYIHjZ1A6w4lBM4HfldTECn94gqlON4LL3uijaaUbieIqcwT5/TG2ClfdhYqr3lhwOQOvTxdpD7xnOrRfXNSzamP/nIg/DeD+42nWs2/9FX+puq28r5+MYsAvIZYCi6zJurf5fYxfxfx1kklEIalGarpjM8L2iA="
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_11481757534006750182",
+    "name": "fetch_page",
+    "result": "<<<UNTRUSTED source=web>>>\nURL: https://job-boards.greenhouse.io/ideo\nTITLE: Jobs at IDEO\n\n## Current openings at IDEO\nIDEO is a global design company.\nCreate a Job Alert\nLevel-up your career by having opportunities at IDEO sent directly to your inbox.\n\n## 10 jobs\n\n## Business Design\nJob\nJob\nBusiness Design Lead New Chicago, IL; San Francisco, CA\nBusiness Design Lead New\nChicago, IL; San Francisco, CA\n\n## Business Development\nJob\nJob\nSenior Business Development Associate London, United Kingdom\nSenior Business Development Associate\nLondon, United Kingdom\n\n## Comm Design - Graphic\nJob\nJob\nSenior Visual Communication Designer Chicago, IL\nSenior Visual Communication Designer\nChicago, IL\nVisual Communication Design Lead Chicago, IL\nVisual Communication Design Lead\nChicago, IL\n\n## Experience\nJob\nJob\nExperience Specialist (Contract) Chicago, IL\nExperience Specialist (Contract)\nChicago, IL\n\n## Interaction Design\nJob\nJob\nInteraction Design Lead London, United Kingdom\nInteraction Design Lead\nLondon, United Kingdom\nSenior Designer, Visual Interaction Design Cambridge, MA\nSenior Designer, Visual Interaction Design\nCambridge, MA\n\n## Software Design\nJob\nJob\nCreative Technology Lead Chicago, IL\nCreative Technology Lead\nChicago, IL\nSenior Software Design Lead San Francisco, CA\nSenior Software Design Lead\nSan Francisco, CA\n\n## Strategy Design\nJob\nJob\nProduct Strategy Lead Chicago, IL\nProduct Strategy Lead\nChicago, IL\n<<<END UNTRUSTED>>>"
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_10162867832866604972",
+    "name": "record_finding",
+    "args": {
+     "source_url": "https://job-boards.greenhouse.io/ideo",
+     "stance": "supports",
+     "claim": "IDEO has an opening for a Senior Visual Communication Designer and a Visual Communication Design Lead in Chicago, both of which are roles closely aligned with presentation design.",
+     "quote": "Senior Visual Communication Designer Chicago, IL\nVisual Communication Design Lead Chicago, IL",
+     "source_title": "Jobs at IDEO"
+    },
+    "sig": "ErYBCrMBAVjVB3uJ48PNjCqGB2PqtG0L/Wf5bZpalXZGf17GwnS+71MmvnQyiimQg063eAQqNYifFgCDuUNz4vqTb2xqmLlTcurO/NRCnLKALk7cAEuVp3RjtaE7ztoyTAm4+xfJoTPFkXxmB8XW94cIjTcQXLmmtp4yfj3FzI8dFqYg0psQCafrgWR+iDzue8VcngpQAJOEhAx0GczUfK+rBWpJLuQj8jlVji5xmSxqZQO2LcM7aXw="
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_10162867832866604972",
+    "name": "record_finding",
+    "result": "status=done action=record_finding source=11 quote_check=exact"
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_12555982293823286968",
+    "name": "subquestion_done",
+    "args": {
+     "confidence": "high",
+     "summary": "Bain & Company has an open \"Presentation Designer, Creative Services\" role in Lisbon. IDEO is hiring for \"Senior Visual Communication Designer\" and \"Visual Communication Design Lead\" in Chicago, which are relevant to presentation design. No specific, clearly titled \"Presentation Designer\" openings were found for McKinsey or BCG."
+    },
+    "sig": "ErYBCrMBAVjVB3vFPOEm8Ggt0frXvjFr33kozhRKpbWwsIR3egbf+6LzuwlfJ173gmGMvLKt42PIlsA/v2TSF5biMXoWRuT8poBE7/wxpmQmv1md1MqO+x+cJVPvFTtn8dXtdNQ0C10ZxYF3prX1imDuJXu3Rxc6J4NiWFseXA9Zi6OqbkPR9FdNWaXeHRPQZUkDYQtjANLlOG8CABrQdLdKSkCvpaQmrrkGbHc2X9I/z7yj+2YUsKs="
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_12555982293823286968",
+    "name": "subquestion_done",
+    "result": "status=done action=subquestion_done question=5"
+   }
+  ]
+ }
+]

@@ -42,7 +42,7 @@ from PyQt6.QtGui import (
 # Video playback for the HUD. Part of PyQt6, so it costs no new dependency —
 # but the multimedia plugins are a separate piece of the Qt install and can be
 # absent on a stripped-down system, so a failure here disables one feature
-# rather than stopping JARVIS from starting.
+# rather than stopping AURA from starting.
 try:
     from PyQt6.QtMultimedia import QAudioOutput, QMediaPlayer
     from PyQt6.QtMultimediaWidgets import QGraphicsVideoItem
@@ -85,7 +85,7 @@ def _read_full_config() -> dict:
 
 # Single source of truth for the release name — the window title, the header
 # badge and the readme must never disagree again.
-APP_VERSION  = "MARK LVIII"
+APP_VERSION  = "AURA"
 APP_PROTOCOL = APP_VERSION.split()[-1]
 
 _DEFAULT_W, _DEFAULT_H = 980, 700
@@ -103,7 +103,7 @@ class C:
     BORDER    = "#0d3347"
     BORDER_B  = "#1a5c7a"
     BORDER_A  = "#0f4060"
-    PRI       = "#00d4ff"
+    PRI       = "#ef4444"
     PRI_DIM   = "#007a99"
     PRI_GHO   = "#001f2e"
     ACC       = "#ff6b00"

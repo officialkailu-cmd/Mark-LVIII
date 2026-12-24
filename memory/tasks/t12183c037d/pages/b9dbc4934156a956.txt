@@ -1,0 +1,101 @@
+## Find your exact rate
+Typical project work, moderate complexity.
+AI tools
+Factor in AI tool subscriptions
+Your rate sits top of the market for this profession.
+Was this helpful?
+Community data
+What do you actually charge?
+Anonymous, hourly, in USD. Published only as an aggregate, with its sample size.
+
+## How much should you charge for freelance presentation design?
+Updated December 2026 · Rate bands estimated by WhatShouldICharge · BLS OEWS May 2025 used for the percentile comparison
+Find your rate based on market data, deck complexity, and presentation type.
+Presentation designers in the US charge $50 to $150 per hour, with $100 the recommended middle. Pitch decks run $2,000 to $10,000 by slide count and research depth. Conference keynote decks run $5,000 to $15,000. BLS puts the median wage for graphic designers at $62,960 a year.
+Floor
+$50
+per hour
+Typical
+$100
+per hour
+Premium
+$150
+per hour
+
+## Find your exact rate
+Typical project work, moderate complexity.
+AI tools
+Factor in AI tool subscriptions
+Your rate sits top of the market for this profession.
+Was this helpful?
+Community data
+What do you actually charge?
+Anonymous, hourly, in USD. Published only as an aggregate, with its sample size.
+
+## How we calculated this
+The rates on this page are derived from BLS OEWS May 2025 wage data for occupation code 27-1024 , adjusted for freelance overhead using a transparent four-step formula.
+The three rate bands above are WhatShouldICharge's own estimate of observed freelance pricing, not a figure published by the Bureau of Labor Statistics. BLS wage data anchors the percentile comparison in the calculator, which is a different number and is labelled where it appears.
+- 01 Floor calculation Your target income × 1.153 (SE tax) + annual software and tool costs, divided by billable hours. This is the minimum rate that covers your costs.
+Floor calculation
+Your target income × 1.153 (SE tax) + annual software and tool costs, divided by billable hours. This is the minimum rate that covers your costs.
+- 02 Market benchmarking The base rate is positioned against BLS percentile data for your metro. You see exactly where you land — p10 through p90.
+Market benchmarking
+The base rate is positioned against BLS percentile data for your metro. You see exactly where you land — p10 through p90.
+- 03 Skill and complexity adjustments Multipliers of 0.85×–1.65× reflect your skill level and the complexity of the work. High-stakes, strategic work earns more.
+Skill and complexity adjustments
+Multipliers of 0.85×–1.65× reflect your skill level and the complexity of the work. High-stakes, strategic work earns more.
+- 04 Regional cost adjustment BEA Regional Price Parities (RPP) adjust the final rate for local cost of living. San Francisco commands more; Austin less.
+Regional cost adjustment
+BEA Regional Price Parities (RPP) adjust the final rate for local cost of living. San Francisco commands more; Austin less.
+
+## What changes the price
+- Number of slides
+- Presentation type (pitch deck, keynote, sales, training)
+- Data visualization complexity
+- Custom illustration or icon needs
+- Animation and transition requirements
+- Template vs fully custom design
+- Content writing or story structuring included
+- Revision rounds
+
+## Real quote breakdowns
+
+## Series A Pitch Deck (20 Slides)
+Investor pitch deck for a fintech startup. 20 slides, custom data visualizations, narrative arc, competitive landscape, financial projections.
+Breakdown
+60 hrs × $100/hr. Story structure + content ($1,800). Design system + templates ($1,500). Custom slides ($1,700). Revisions + polish ($1,000).
+
+## Conference Keynote (45 min)
+High-impact keynote for a tech conference speaker. 80 slides, cinematic transitions, custom photography treatment, speaker notes.
+Breakdown
+80 hrs × $150/hr. Narrative design ($3,000). Visual concept + design system ($3,500). Slide production ($3,500). Animation + rehearsal support ($2,000).
+
+## Sales Deck Template System
+Modular sales deck system with 40 master slides, customizable sections, brand guidelines integration, and training for the sales team.
+Breakdown
+80 hrs × $100/hr. Discovery + brand audit ($1,500). Master template design ($3,000). Module variations ($2,000). Documentation + training ($1,500).
+
+## Frequently asked questions
+
+## Should I charge per slide or per project for presentation design?
+Per-project is generally better because slide count does not reflect complexity. A 10-slide pitch deck with custom data visualizations takes more time than a 40-slide corporate template. If you must quote per-slide, charge $100-$300/slide for custom work and $50-$100/slide for template-based work.
+
+## How much should I charge for a pitch deck?
+Startup pitch decks range from $2,000 (template-based, client provides content) to $10,000+ (fully custom, includes narrative strategy and data visualization). Series A/B pitch decks that require financial modeling visualization and competitive analysis command $6,000-$15,000.
+
+## Should presentation designers include content writing?
+Content strategy and story structuring should be offered as a separate line item, not bundled into design. Many clients need both, but billing separately ensures you are compensated for the strategic thinking. Content/story services add 30-50% to the project total.
+
+## What software should I deliver presentations in?
+Deliver in whatever the client uses — typically PowerPoint, Google Slides, or Keynote. Charge a 10-15% premium for multi-format delivery (e.g., designing in Keynote and exporting to PowerPoint). Figma-based presentation design is growing but still niche.
+
+## How do I price presentation design retainers?
+Retainers work well for companies that need regular decks (sales teams, consultancies, VC firms). Price at $2,000-$5,000/month for 10-20 slides of new or updated content per month. Include a rollover clause — unused slides expire after 60 days to prevent backlog dumping.
+
+## Related professions
+
+## The short version
+- → Floor rate: $50 /hr . Typical: $100 /hr . Premium: $150 /hr .
+- → Presentation designers in the US charge $50 to $150 per hour, with $100 the recommended middle .
+- → The biggest rate drivers: Number of slides, Presentation type (pitch deck, keynote, sales, training), Data visualization complexity .
+- → Rates are based on BLS OEWS May 2025 data, adjusted for freelance overhead, skill level, complexity, and regional cost of living.

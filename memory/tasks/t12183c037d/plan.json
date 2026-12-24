@@ -1,0 +1,67 @@
+{
+ "goal": "Provide a comprehensive guide on hiring freelance presentation designers, covering standard rates, sourcing platforms, essential skills, and evaluation best practices.",
+ "language": "English",
+ "complete": "A detailed breakdown of typical pricing models and rates (per hour, per slide, and fixed project tiers), an analysis of top hiring platforms and specialized presentation agencies, key technical and conceptual design competencies to evaluate, and actionable hiring tips from portfolio review to briefing and test projects.",
+ "subqs": [
+  {
+   "id": 1,
+   "q": "What are the typical freelance rates for presentation designers across experience levels, pricing models (per hour, per slide, per project), and regions?",
+   "queries": [
+    "freelance presentation designer rates per hour per slide 2025 2026",
+    "presentation design pricing guide freelance hourly rate",
+    "how much does a freelance presentation designer charge"
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  },
+  {
+   "id": 2,
+   "q": "What are the best platforms, specialized agencies, and marketplaces to hire presentation designers?",
+   "queries": [
+    "best platforms hire presentation designers Upwork Fiverr Superside",
+    "top presentation design agencies freelance marketplaces",
+    "hire freelance PowerPoint Google Slides presentation designer platforms"
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  },
+  {
+   "id": 3,
+   "q": "What core technical, visual, and strategic skills should clients look for in a presentation designer?",
+   "queries": [
+    "essential skills presentation designer portfolio storytelling data viz",
+    "what skills to look for hiring presentation designer",
+    "pitch deck designer key competencies software skills"
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  },
+  {
+   "id": 4,
+   "q": "What are the best practices and tips for vetting, interviewing, briefing, and hiring the right presentation designer?",
+   "queries": [
+    "how to hire presentation designer tips vetting portfolio test project",
+    "briefing a presentation designer checklist best practices",
+    "presentation design contract milestones deliverables tips"
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  }
+ ]
+}

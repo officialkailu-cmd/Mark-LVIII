@@ -1,0 +1,308 @@
+[
+ {
+  "role": "user",
+  "text": "[RESEARCH GOAL] Identify how to perform daily searches on Reddit, LinkedIn, and Upwork for presentation design leads and verify email access limitations.\n[THE PLAN]\n  1. How to effectively search Reddit for recent presentation design requests using boolean or search operators  (done)\n  2. How to search LinkedIn for posts looking for presentation design services  (done)\n  3. How to search Upwork for recent client jobs requesting presentation design\n  4. AURA constraints regarding email access and local file execution (Excel)\n\n[NOW: QUESTION 3] How to search Upwork for recent client jobs requesting presentation design\nSuggested searches: site:upwork.com/jobs presentation design; site:upwork.com presentation designer needed\nTime for this question: about 6.1 minutes, 30 rounds."
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_2372373305908627319",
+    "name": "search_web",
+    "args": {
+     "query": "site upwork com jobs presentation design"
+    },
+    "sig": "EqQBCqEBAVjVB3ttpxmb3szbdS2LOPPbrg4oX0AXkoCtC/BePQcG0kRsEoVka/G6L5TsQPRWRf6WTBG4ep1DaVlUttlLnRyzGOtxw+8RO7l8+ViFjqUglzQp9iP1xWqXo8I341GcqEA6ckJ6d4rvxs72SD3/AJc4hEC1/sd8ylIZZwEQi8O59+dTwmJog85QyiNvCvcclkneTr3QjE0RHuFYrtq+Rj4="
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_2372373305908627319",
+    "name": "search_web",
+    "result": "status=failed action=search_web query=\"site upwork com jobs presentation design\" reason=\"no results — try other words or another language\" -- This did NOT happen. Tell the user so in their own language, with the reason. Do not claim any part of it succeeded."
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_7966274654601952300",
+    "name": "search_web",
+    "args": {
+     "query": "Upwork search operators for client jobs presentation design"
+    },
+    "sig": "EqQBCqEBAVjVB3vRC6uAHmgnkMcZvXAdGvWrsGG5ciZOcYuWe1mxJ4qzBJTGZa7ChrLEz2PFn0xNzr0Gd00oQQu/doP09lyL+4/rGIWljYVsfJ0yt65tBbQJ8P5NjRsLfHpG4jXZILQ/EyewnqSA+J90Po/C9h50bUONN4BF5DnsjoaDGv8lGyXiEq0KFItKCwKj9GI+dUtzhAAkRZMD487O1K5qsw4="
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_7966274654601952300",
+    "name": "search_web",
+    "result": "<<<UNTRUSTED source=web>>>\nResults for: Upwork search operators for client jobs presentation design\n1. Presentations Freelance Jobs: Work Remote & Earn Online\n   https://www.upwork.com/freelance-jobs/presentations/\n   Browse 4,677 open jobs and land a remote Presentations job today. See detailed job requirements, compensation, duration, employer history, & apply today.\n2. Presentation Design - Upwork\n   https://www.upwork.com/services/presentation-design\n   Upwork is home to hundreds of presentation design freelancers who have revolutionized the business world through their work. You can read more about presentation design freelancers here.\n3. How to use advanced search techniques to find jobs - Upwork\n   https://support.upwork.com/hc/en-us/articles/1500007921782-How-to-use-advanced-search-techniques-to-find-jobs\n   Upwork job search uses keywords, categories, and skills to match you with relevant opportunities. Use Boolean logic or Advanced Search filters to refine and improve your results.\n4. Advanced search techniques for finding talent - Upwork\n   https://support.upwork.com/hc/en-us/articles/1500007918681-Advanced-search-techniques-for-finding-talent\n   Advanced search uses Boolean logic to help you refine your results by combining your search keywords with operators like AND, NOT, and OR. If you’re already comfortable with Boolean searches, you can enter them directly into the search bar on your home page when you enter keywords.\n5. How to Choose Keywords for Upwork Job Search and Alerts (2026)\n   https://upwork-scout.com/blog/upwork-job-search-keywords\n   Nov 1, 2026 · This guide covers how to find the words clients actually use, how to structure them into searches that are both wide and clean, and how to keep the list sharp over time. The full operator syntax is in the Upwork advanced search filters guide; this article is about what to put inside th\n6. Upwork Advanced Search Filters: The Complete Guide (2026)\n   https://upwork-scout.com/blog/upwork-advanced-search-filters-guide\n   Jul 7, 2026 · TL;DR: Upwork search supports boolean operators (AND/OR/NOT, quotes, parentheses) plus facet filters for category, budget, experience level, job type, client history and more.\n7. Upwork designs, themes, templates and downloadable graphic ...\n   https://dribbble.com/tags/upwork\n   Discover 1,600+ Upwork designs on Dribbble. Your resource to discover and connect with designers worldwide.\n<<<END UNTRUSTED>>>"
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_11350193672033961572",
+    "name": "fetch_page",
+    "args": {
+     "url": "https://support.upwork.com/hc/en-us/articles/1500007921782-How-to-use-advanced-search-techniques-to-find-jobs"
+    },
+    "sig": "EqQBCqEBAVjVB3sjB86m6XAqv9yVOEmYwQSVJ02pOUcv+0HIJe5ctVLDC8fhMH4yVnP5LVs4kZEvvr0uWRnaiW+aUfBoWFYNAoX7Gw6kB9SOnbfKW49JU8UENwD5tG7uKo36pbNtYdNZja3C1UQu9zzz7Rb6Ztbe/unY0S8z8Ll4CqU/3HTymBtznuRblB9PqZSkKLUblwlgZ3treBRPNU8UcK7sXRo="
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_11350193672033961572",
+    "name": "fetch_page",
+    "result": "<<<UNTRUSTED source=web>>>\nURL: https://support.upwork.com/hc/en-us/articles/1500007921782-How-to-use-advanced-search-techniques-to-find-jobs\nTITLE: How to use advanced search techniques to find jobs – Upwork Customer Service & Support | Upwork Help\n\n## How to use advanced search techniques to find jobs\n- How to get instant job alerts\n- How the Upwork job digest email works\n- How to Boost a Message for freelancers\n- How to search for jobs on Upwork\n- How to use advanced search techniques to find jobs\n- Upwork Now: For Freelancers\n- What are featured jobs on Upwork?\n- What is the \"hire rate\" I see on a client's profile?\nUpwork job search uses keywords, categories, and skills to match you with relevant opportunities. Use Boolean logic or Advanced Search filters to refine and improve your results.\n\n## In this article\n- How does search work when I'm looking for jobs?\n- How do I improve the results I get when I search for jobs?\n\n## How does search work when I'm looking for jobs?\nWhen you search for jobs, our algorithm uses client-generated information such as category, desired skills, title, and job description.\nYou can search with your own keywords or use the ones that are auto-suggested when you begin typing in the search bar.\nNote: We can’t reveal everything about how search functions work because doing so could make it easier for some users to artificially boost their rankings.\n\n## How do I improve the results I get when I search for jobs?\nOur Advanced Search function utilizes Boolean logic to optimize your search and maximize your results. Boolean search is a type of search allowing you to combine keywords with operators (or modifiers) such as AND, NOT, and OR to further produce more relevant results.\nIf you’re familiar with utilizing Boolean functions in searches, you may do so directly in the search bar on your home page. Otherwise, click the “Advanced Search” link below the search bar to open the Advanced Search window. We currently support the following functions: You can use the different Advanced Search fields separately or in various combinations.\n\n## All of these words\nThis search function will show you job listings that include all of the keywords you input, regardless of what order they appear in. If you search “content marketing writer,” results will only include jobs that include the words “content,” “marketing,” and “writer.”\n\n## Any of these words\nThis search function will show you jobs that include at least one of the keywords you input. If you search “content marketing writer,” results will include jobs that include the word “content,” “marketing,” or “writer,” or combinations thereof.\n\n## The exact phrase\nJust as it sounds, this search function will show you jobs that include your input keyword(s) exactly as you entered it. If you search “content marketing writer,” results will only include job posts that use that exact phrase word-for-word.\n\n## Exclude these words\nIf the results you get with other functions are too broad, you can try excluding unwanted keywords. For example, if you’re looking for a blog writing opportunity but searching “content marketing writer” results in too many webpage-related jobs, you can input “webpage” into this box. Job posts that include the word “webpage” will be filtered out of your results.\n\n## Title search\nThis search field is an “any of these words” search function, but limited to job titles. If you search for “content marketing writer,” your results will include jobs with the word “content,” “marketing,” or “writer” in the title.\n\n## Skills search\nThis search field functions as an “all of these words” search, specifically using skills recognized by Upwork. You can search for as many skills as you like, though the more you include in a single search, the more limited your results will be.\nNote: If you use Boolean operators — NOT , AND , and OR — directly in the search bar, you must type them in all uppercase letters for them to work. You can use parentheses for sub-searches and * for wildcard searches. + , - , and ! operators are currently not supported.\n- How to get instant job alerts\n- How the Upwork job digest email works\n- How to Boost a Message for freelancers\n- How to search for jobs on Upwork\n- How to use advanced search techniques to find jobs\n- Upwork Now: For Freelancers\n- What are featured jobs on Upwork?\n- What is the \"hire rate\" I see on a client's profile?\nUpwork Help\n\n## Do you need additional help?\nGet Support\n\n## Log in for personalized service and assistance.\n<<<END UNTRUSTED>>>"
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_12949777183126221187",
+    "name": "fetch_page",
+    "args": {
+     "url": "https://upwork-scout.com/blog/upwork-advanced-search-filters-guide"
+    },
+    "sig": "EqQBCqEBAVjVB3v/IDW2c1wDCwVBWlPnYsXSpNSiRFTS+Yw7xcCfHMRqsRkcQD+A8zRwOYAARhATYfqNCcL0KXl00bibKjptXfrASL6Muvp0O5lQa0axbkyZwukLPskOix2SWouaznIe+fItAbWBcktwtwmIQDCfAo7GBiJKjLsQIXkOTi1rAo5YTgSg+KPHLki/GRyLblY/2ZFFBn5y/a6EWRWPn5I="
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_12949777183126221187",
+    "name": "fetch_page",
+    "result": "<<<UNTRUSTED source=web>>>\nURL: https://upwork-scout.com/blog/upwork-advanced-search-filters-guide\nTITLE: Upwork Advanced Search Filters: The Complete Guide (2026) · Upwork Scout\n\nTL;DR: Upwork search supports boolean operators (AND/OR/NOT, quotes, parentheses) plus facet filters for category, budget, experience level, job type, client history and more. But several filters serious freelancers need — client spend, client rating, proposal count, already-hired — don't exist in Upwork search at all. This guide covers everything native search can do, then how to get the missing filters.\nMost freelancers type two words into Upwork search and scroll. The search bar is far more capable than that — and knowing its exact limits tells you which tools you need beyond it.\n\n## Boolean search: the full syntax\nUpwork job search supports real boolean queries:\nOperator\nExample\nMatches\nAND (implicit)\nvoice agent\nBoth words, anywhere\nOR\nVapi OR Retell\nEither term\n- (NOT)\nchatbot -wordpress\nchatbot, excluding wordpress posts\n\"quotes\"\n\"voice agent\"\nExact phrase\n( )\n(\"voice agent\" OR Vapi) AND (n8n OR Make)\nGrouped logic\ntitle:\ntitle:automation\nTerm in the job title only\nPractical patterns worth stealing:\n- Niche-stack sweep: (\"Retell\" OR \"Vapi\" OR \"Bland\" OR \"voice agent\" OR \"AI receptionist\") — one query covering every way clients describe your niche. Clients don't know your category's vocabulary; enumerate it for them.\n- Noise killer: append -wordpress -shopify -\"data entry\" (whatever your personal spam is) to every saved search.\n- Title-anchored: title:(\"voice agent\" OR receptionist) for high-precision, low-volume alerts.\n\n## Every native facet filter (2026)\nAfter searching, the left rail exposes:\n- Category / specialty — the taxonomy Upwork assigns to each post\n- Experience level — Entry / Intermediate / Expert (client's self-declared expectation)\n- Job type — hourly vs fixed-price\n- Fixed budget ranges and hourly rate ranges\n- Proposal count ranges — bands like \"Less than 5\" / \"5 to 10\" (useful, coarse)\n- Client info — my previous clients , payment verified\n- Client history — no hires / 1–9 hires / 10+ hires\n- Client location — country\n- Project length — under 1 month / 1–3 / 3–6 / 6+ months\n- Hours per week — under 30 / 30+\n- Number of freelancers needed , contract-to-hire\nThat's a genuinely useful set — learn it. But now look at what's not there.\n\n## The filters Upwork doesn't offer\nThese are the ones that decide whether a job deserves connects, and native search can't express any of them:\nMissing filter\nWhy it matters\nClient lifetime spend (e.g. ≥ $1k)\nThe strongest single predictor a client actually hires and pays ( full client-reading guide )\nClient rating threshold (e.g. ≥ 4.5★)\nScreens serial bad actors with public review trails\nExact max proposal count (e.g. ≤ 20)\nPast ~20 proposals your odds collapse; bands like \"10 to 15\" exist but not custom cutoffs ( why speed and crowding decide outcomes )\nAlready-hired detection\nJob detail shows hires made; search won't exclude filled jobs — you can pay connects to apply to a decided job\nClient country exclude list\nSearch has include-country only; excluding is often what you actually want\nBudget vs your minimum rate\n\"$100 fixed\" posts match your keywords just fine\nAll of this data exists — it's printed on every job detail page. Upwork just doesn't let you query it.\n\n## Getting the missing filters\nTwo routes:\nRoute 1: DIY. Scrape job detail (an Apify actor + n8n schedule is the standard stack — full architecture here ) and apply your own predicates to the client fields before alerting yourself. Total control; real build-and-maintain cost.\nRoute 2: Hosted. Upwork Scout exposes every filter in the tables above as a checkbox or threshold: min/max fixed budget and hourly rate, experience levels, project lengths, workload, max proposals, skip-already-hired, payment-verified-only, min client spend, min rating, min/max past hires, country include and exclude lists — on top of boolean keywords and category subscriptions. Then an AI layer scores whatever survives against your actual profile, 0–100 with a reason, so \"matches all filters but obviously wrong for you \" gets caught too. ( How AI matching works → )\n\n## A filter stack that works\nFor most freelancers, this combination hits the precision/volume sweet spot:\n- Boolean query enumerating your niche's vocabulary (cast wide)\n- Exclude keywords for your personal noise\n- Budget floors at your walk-away number — not your target\n- Client floors: payment verified, ≥ $500 spend or give-new-clients-a-chance off, rating ≥ 4.5\n- Max proposals ≤ 20 and skip already-hired\n- AI threshold ~55% so near-miss keyword matches die quietly\nWide query, hard quality gates. The opposite of what most people do (narrow query, no gates), and it surfaces jobs competitors' narrow searches never see.\n\n## Frequently asked questions\nDoes Upwork support boolean search? Yes — AND, OR, minus-exclusion, quoted phrases, parentheses, and title: all work in job search.\nCan I filter by client spend or rating on Upwork? Not in native search. Those fields exist on job detail pages but aren't queryable — you need a third-party tool that reads full job data.\nCan I exclude jobs that already hired someone? Native search can't. Alert tools that parse job detail (including Upwork Scout) can skip posts where a hire was already made.\n<<<END UNTRUSTED>>>"
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_8969033339186224206",
+    "name": "record_finding",
+    "args": {
+     "source_title": "Upwork Advanced Search Filters: The Complete Guide (2026) · Upwork Scout",
+     "source_url": "https://upwork-scout.com/blog/upwork-advanced-search-filters-guide",
+     "claim": "Upwork native job search supports advanced Boolean operators directly in the search bar, including AND (implicit), OR, NOT (-), exact phrases (\"...\"), parentheses for grouping, and title: filters (e.g., title:presentation).",
+     "quote": "Upwork job search supports real boolean queries: Operator Example Matches AND (implicit) voice agent Both words, anywhere OR Vapi OR Retell Either term - (NOT) chatbot -wordpress chatbot, excluding wordpress posts \"quotes\" \"voice agent\" Exact phrase ( ) (\"voice agent\" OR Vapi) AND (n8n OR Make) Grouped logic title: title:automation Term in the job title only",
+     "stance": "supports"
+    },
+    "sig": "EqQBCqEBAVjVB3ulu8Bubkk0YXnnG+lUG9sGu9mPAmo8FfAMxftfiwie2jgHN0VHCnOg3jnOgslvfGwGQjcwUv5MjQfEZaxPaMZvtP0yGoobH91N1m0e83etcufCrRvWLfeF/HCNeVgXyUFrQa9zh7pkHYH9WIGaqDOghEKKT1Fja44H1CZthZ4T0A2M8pQKc0vMUUwpPraSolRu00W27wr5HRzdSVA="
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_8969033339186224206",
+    "name": "record_finding",
+    "result": "status=done action=record_finding source=5 quote_check=exact"
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_6198570949453693428",
+    "name": "record_finding",
+    "args": {
+     "claim": "Native Upwork search does not support filtering by client lifetime spend, client rating thresholds, exact max proposal counts, or already-hired job exclusion, requiring third-party tools or custom scrapers if those advanced gates are needed.",
+     "source_title": "Upwork Advanced Search Filters: The Complete Guide (2026) · Upwork Scout",
+     "stance": "supports",
+     "quote": "These are the ones that decide whether a job deserves connects, and native search can't express any of them: Missing filter Why it matters Client lifetime spend (e.g. ≥ $1k) The strongest single predictor a client actually hires and pays Client rating threshold (e.g. ≥ 4.5★) Screens serial bad actors with public review trails Exact max proposal count (e.g. ≤ 20) Past ~20 proposals your odds collapse Already-hired detection Job detail shows hires made; search won't exclude filled jobs",
+     "source_url": "https://upwork-scout.com/blog/upwork-advanced-search-filters-guide"
+    },
+    "sig": "EqQBCqEBAVjVB3sXIFnfkdB38dBmdWL96IrSryejJcfURFP5JOgsX2gjikV+dliFnpJpszzcxomVBpBnqztcsHRDCKcyZ8PdZfhxJrgEnp4I+Y0AIz4vWZHoLKyDh072pDjR0BNyBHY3FECyBCN0DvxmuMPwIm/GJZMZQtJZEaJ024Bz79oiAlTWFmESZii2RXCESKZwPAitkom+py4qhpZwPd1GiSQ="
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_6198570949453693428",
+    "name": "record_finding",
+    "result": "status=done action=record_finding source=5 quote_check=partial"
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_736924975086640321",
+    "name": "subquestion_done",
+    "args": {
+     "confidence": "high",
+     "summary": "Upwork natively supports Boolean operators (AND, OR, NOT/-, quotes, parentheses, title:) for job searches. However, native search lacks advanced quality filters such as client lifetime spend, rating thresholds, exact proposal counts, and already-hired exclusion, which require external tools or scrapers."
+    },
+    "sig": "EqQBCqEBAVjVB3s8RSEfqOJSljDoVYhXV2+QYGpExh8/Ch1fT3ymbgsbr8II4/DB2eYRGPRXbiiEnP2BPFfQlVQq+qivmmQIM8rksklO1hCkLpxwR1JArOBOGhVp0KxIAbr1ZFOmfqr0ei9Lbrd7MujBepJqGaoGYnDo7qxqJxr4b+4TA6XP8XpyuQoeYo7NXha3YHyXDv8xARN54ks0sIaWEtTH4dQ="
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_736924975086640321",
+    "name": "subquestion_done",
+    "result": "status=failed action=subquestion_done reason=\"not yet: findings for this question come from 1 page(s) read in full. Read at least 1 more independent source(s) with fetch_page and record what they say — unless you have searched and there are none; then call this again and say so.\" -- This did NOT happen. Tell the user so in their own language, with the reason. Do not claim any part of it succeeded."
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_2572802772927206998",
+    "name": "fetch_page",
+    "args": {
+     "url": "https://support.upwork.com/hc/en-us/articles/1500007918681-Advanced-search-techniques-for-finding-talent"
+    },
+    "sig": "EqQBCqEBAVjVB3uoL8fLEwZXB0Zernh/W0FXVl0P2j0PjI53wu9p+tDoDKD+8+H/Q5gnD3NHEZJdQK7WrrQGDIl1ZsOjt7IJyamHkP7ESyFzF+1szV5n1S5ftgScQ4OPOH0RhVc6B+QfgqVpVdmMKn/W7ku7C523O118Jpnj9Z6Ls23NVG8Xnl1r2O3dLgvk2ijXk5P4C4txfg2Rja7YY8/eKONBrIY="
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_2572802772927206998",
+    "name": "fetch_page",
+    "result": "status=failed action=fetch_page url=https://support.upwork.com/hc/en-us/articles/1500007918681-Advanced-search-techniques-for-finding-talent reason=\"the site answered 403\" -- This did NOT happen. Tell the user so in their own language, with the reason. Do not claim any part of it succeeded."
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_13446485152310486145",
+    "name": "search_web",
+    "args": {
+     "query": "site:support.upwork.com \"advanced search\" jobs"
+    },
+    "sig": "EqQBCqEBAVjVB3tPc9+qzdnKXKNaxwLFDOxw8E5qY+nowR7Wz0L02GJ1GnTnlIyEa4p4206qIxxZkfTdqCtzfU5r97NucVYv95Ciyg/uiNLUaDaEhDX3LmjcQXu8vmTo4tZ/14Wny5rIxxIyuBECxhEG5LqTeT2NI32Rov34uR8KUdD/Z0TER7iGKaU/rfHgZKqu+uXIS0NuTtY2zv0BdqARA6X+spg="
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_13446485152310486145",
+    "name": "search_web",
+    "result": "<<<UNTRUSTED source=web>>>\nResults for: site:support.upwork.com \"advanced search\" jobs\n1. How to use advanced search techniques to find jobs - Upwork\n   https://support.upwork.com/hc/en-us/articles/1500007921782-How-to-use-advanced-search-techniques-to-find-jobs\n   Upwork job search uses keywords, categories, and skills to match you with relevant opportunities. Use Boolean logic or Advanced Search filters to refine and improve your results.\n2. Use advanced search techniques to find talent - Upwork\n   https://support.upwork.com/hc/en-us/articles/17935726681875--Use-advanced-search-techniques-to-find-talent\n   Upwork’s Advanced Search uses Boolean logic and filters to help you find talent more precisely. Use fields like “All of these words,” “Exact phrase,” or “Exclude these words,” or apply Boolean operators (AND, OR, NOT) in the main search bar.\n3. Advanced search techniques for finding talent - Upwork\n   https://support.upwork.com/hc/en-us/articles/1500007918681-Advanced-search-techniques-for-finding-talent\n   Advanced search functions help you drill down on more specific results to find the right freelancer faster. You'll start a search using your own keywords or the auto-suggestions that appear as you type. These suggestions come from Upwork’s search algorithm to help guide your results.\n4. Search for Talent – Upwork Customer Service & Support ...\n   https://support.upwork.com/hc/en-us/sections/360002713493-Search-for-Talent\n   Upwork’s advanced search helps clients refine freelancer results using Boolean logic. Users can combine keywords with AND, OR, and NOT (in uppercase) or use filters like “exact phrase,” “exclude ...\n5. How to search for jobs on Upwork\n   https://support.upwork.com/hc/en-us/articles/211063078-How-to-search-for-jobs-on-Upwork\n   Type a basic keyword search in the box, choose the Advanced Search link for more options, or use the filters on the left to narrow your results. Learn about the advanced search options here.\n6. Search Projects – Upwork Customer Service & Support | Upwork Help\n   https://support.upwork.com/hc/en-us/sections/360002707313-Search-Projects\n   How to use advanced search techniques to find jobs Upwork job search uses keywords, categories, and skills to match you with relevant opportunities. Use Boolean logic or Advanced Search filters to refine and ... Continue reading\n7. Search for talent – Upwork Customer Service & Support ...\n   https://support.upwork.com/hc/en-us/articles/17935950691347--Search-for-talent\n   Use Advanced Search to refine your keywords after an initial search in the Talent search box. You may want to use this if you’re looking for very specific details and want to filter out other results.\n<<<END UNTRUSTED>>>"
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_1683809963596482952",
+    "name": "fetch_page",
+    "args": {
+     "url": "https://support.upwork.com/hc/en-us/articles/17935726681875--Use-advanced-search-techniques-to-find-talent"
+    },
+    "sig": "EqQBCqEBAVjVB3ughZju7yz3Sub1fTi381IIzEwUD/4e8N2De4mtRODHrf9kXZLThqJr7OilvKdUzCrgU5mZ2jzryoWbD6aSGhPvlz+qWlOlZMuRCmOd1hVwfqSyFQzIAXoEw0lD4dWOEgOSyjhsgf45ScUbNLW02QMLwrsZ0O8X2O9gvQLGlXigFoIaObXSpGtrB5jePtf8DR+8N+rT9HxoqIUiDBE="
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_1683809963596482952",
+    "name": "fetch_page",
+    "result": "<<<UNTRUSTED source=web>>>\nURL: https://support.upwork.com/hc/en-us/articles/17935726681875--Use-advanced-search-techniques-to-find-talent\nTITLE: ✓ Use advanced search techniques to find talent – Upwork Customer Service & Support | Upwork Help\n\n## ✓ Use advanced search techniques to find talent\n- What is Project Catalog on Upwork?\n- ✓ About the Availability Badge\n- ✓ Check the status of your BYO freelancer invitation\n- ✓ Choose an agency or freelancer\n- ✓ Choose job categories and descriptions\n- ✓ Decide between hourly and fixed-price contract\n- ✓ Edit or close a job post\n- ✓ End an Upwork Payroll assignment\n- ✓ Fill an Enterprise job\n- ✓ Get help finding talent and managing work\nUpwork’s Advanced Search uses Boolean logic and filters to help you find talent more precisely. Use fields like “All of these words,” “Exact phrase,” or “Exclude these words,” or apply Boolean operators (AND, OR, NOT) in the main search bar. Combine functions to narrow or expand search results effectively.\nWe know how important it is for you to find the right freelancer for your project the first time around. Our search functions are important tools for doing that, and we understand that the better you know them, the more effectively you can use them. We can’t reveal everything about how search functions work because doing so could make it easier for some users to artificially boost their rankings, but we can share some tips and tricks for maximizing our Advanced and Boolean search functions.\n\n## How search works\nWhen you search for freelancers, our algorithm uses both platform-generated data — things like number of completed projects and client feedback — and freelancer-generated information such as descriptions of their offered services. Read more about how search works and best practices here .\nYou can search with your own keywords or use the ones that are automatically suggested when you begin typing in the search bar.\n\n## Advanced search\nOur Advanced Search function applies Boolean logic to your search keywords to optimize your results. Boolean search is a type of search allowing you to combine keywords with operators such as AND, NOT, and OR to further produce more relevant results.\nIf you’re familiar with utilizing Boolean functions in searches, you may do so directly in the search bar on your home page. Otherwise, go to the search section of the Talent page and click on the Advanced Search link to open the menu. We currently support the following functions:\n- All of these words — This search function will show you profiles that include all of the keywords you input, regardless of what order they appear in. If you search “content marketing writer,” results will only include profiles that include the words “content,” “marketing,” and “writer.”\n- Any of these words — This search function will show you profiles that include at least one of the keywords you input. If you search “content marketing writer,” results will include profiles that include the word “content,” “marketing,” or “writer,” or combinations thereof.\n- The exact phrase — Just as it sounds, this search function will show you profiles that include your input keyword(s) exactly as you entered it. If you search “content marketing writer,” results will only include profiles that use that exact phrase word-for-word.\n- Exclude these words — If the results you get with other functions are too broad, you can try excluding unwanted keywords. For example, if you’re looking for a blog writer but searching “content marketing writer” results in too many webpage writers, you can input “webpage” into this box. Profiles that include the word “webpage” will be filtered out of your results.\n- Title search — This search field is an “any of these words” search function, but limited to profile titles. If you title search for “content marketing writer,” your results will include profiles with the word “content,” “marketing,” or “writer” in the title.\nYou can use these different Advanced Search fields separately or in various combinations. If you use Boolean operators — NOT, AND, and OR — directly in the search bar, you must type them in all uppercase letters for them to work. Please note that +, -, and ! operators are currently not supported. No Boolean operators are supported in Proposal Manager .\n- What is Project Catalog on Upwork?\n- ✓ About the Availability Badge\n- ✓ Check the status of your BYO freelancer invitation\n- ✓ Choose an agency or freelancer\n- ✓ Choose job categories and descriptions\n- ✓ Decide between hourly and fixed-price contract\n- ✓ Edit or close a job post\n- ✓ End an Upwork Payroll assignment\n- ✓ Fill an Enterprise job\n- ✓ Get help finding talent and managing work\nUpwork Help\n\n## Do you need additional help?\nGet Support\n\n## Log in for personalized service and assistance.\n<<<END UNTRUSTED>>>"
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_10553033863621810023",
+    "name": "record_finding",
+    "args": {
+     "quote": "If you’re familiar with utilizing Boolean functions in searches, you may do so directly in the search bar on your home page. Otherwise, go to the search section of the Talent page and click on the Advanced Search link to open the menu. We currently support the following functions: All of these words, Any of these words, The exact phrase, Exclude these words, Title search. If you use Boolean operators — NOT, AND, and OR — directly in the search bar, you must type them in all uppercase letters for them to work.",
+     "source_title": "Use advanced search techniques to find talent – Upwork Customer Service & Support",
+     "claim": "Upwork's official documentation confirms that native search supports Boolean operators (AND, OR, NOT in uppercase) and advanced search fields such as 'All of these words', 'Exact phrase', 'Exclude these words', and 'Title search' for filtering listings.",
+     "stance": "supports",
+     "source_url": "https://support.upwork.com/hc/en-us/articles/17935726681875--Use-advanced-search-techniques-to-find-talent"
+    },
+    "sig": "EqQBCqEBAVjVB3v6xMZ2IvdYQ99y3LTHZUtH3eHKNz6xTfN6duU9o6dIuV3bp8kOuManBiOg3w9VmHIxVAIli249rqrfkkBcmIVGVrJ0ukRgCSLxkJ7c7wU63s+9+Vyl6vpRRVUOhL5r5OK8UrYuAmooHfYpWSPyvgEQHHKZK9zVKf3tiZJP7Cn4Xk5a0ek0rTi3Q/HZBXm6ahoqVlmExe4mTysbATI="
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_10553033863621810023",
+    "name": "record_finding",
+    "result": "status=done action=record_finding source=6 quote_check=partial"
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_16563155461650293963",
+    "name": "subquestion_done",
+    "args": {
+     "confidence": "high",
+     "summary": "Upwork job search supports both native advanced search fields (All words, Exact phrase, Exclude words, Title search) and direct uppercase Boolean operators (AND, OR, NOT). However, advanced filters like specific client spend, ratings, or filled status require third-party tools."
+    },
+    "sig": "EqQBCqEBAVjVB3trGRTk/+JYBryh57hakNeMsjOVpxW963OwhJUxXLrPeYHOVkscuq9wHHUYIHvO48FCkL2J437Urw47mDV1OXG/H1VqehGodKmF46tk9AV7q6TUhEAb7xznnu3oCDalK5gea45Ep9GM27jssAcnjexxSheTdk6QukKBuRcbPH/d/C6LfTFt3Z9/tctSoesxDUUkLM0QlvAAipn8kwY="
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_16563155461650293963",
+    "name": "subquestion_done",
+    "result": "status=done action=subquestion_done question=3"
+   }
+  ]
+ }
+]

@@ -1,0 +1,272 @@
+## Top Consulting Firms in 2026: MBB, the Big Four, and Beyond
+Compare the top consulting firms of 2026, from MBB to the Big Four and boutiques. See how they rank, what each does, plus direct links to every firm's careers page.
+Written by:
+Bifei Wang
+Edited by:
+Updated July 2026 with live job market data from 800+ consulting and strategy intern postings.
+
+## TL;DR
+• The top consulting firms in 2026 are led by MBB (McKinsey, Bain, and Boston Consulting Group), which have held the top three Vault Consulting 50 spots every year since 2018, with entry acceptance rates near 1%.
+• The Big Four (Deloitte, PwC, EY, and KPMG) are the largest by scale, with combined FY2025 revenue above $220 billion and strategy arms that compete with MBB on many projects.
+• Boutique and specialist firms trade brand reach for deep focus, covering strategy, technology, cybersecurity, data, and healthcare, often with earlier responsibility.
+• "Best" isn't one answer. The right firm depends on the work you want, the lifestyle you can handle, and the path you can realistically get into.
+Externships are short, remote professional experience programs where you work on a real project with a real company. A Corporate Strategy Externship mentored by Eric Ries , a deal-sourcing and startup analysis project with HP Tech Ventures , or a business intelligence build with Wayfair gives you the kind of consulting-style work you can put on a resume before recruiting opens. Explore all Externships .
+
+## What Is Consulting, and What Do Consulting Firms Actually Do?
+Consulting is the business of being hired to solve a problem you don't have the time, expertise, or distance to solve yourself. A firm sends in a team to diagnose the issue, dig into it, and hand the client a recommendation they can actually act on. Management consulting is the broad version, covering strategy, operations, and the messy business of how a company is run.
+Why does any of this matter to you right now? Because it's one of the most wanted entry points we see. Having sat down one-on-one with thousands of students over 7 years, we've watched consulting stay near the top of the list. When students told us what they want to explore next, consulting came in at 13.5%, right behind data analytics and finance.
+
+## What does a consultant actually do day-to-day?
+A consultant turns messy questions into clear answers. Projects move in arcs. You scope the problem with the client, gather data, interview the people who actually do the work, build an analysis, then present it back as a recommendation. You're not running the company. You're the outside brain leaders borrow when a decision is too big to wing.
+The mix shifts by firm and project. One week you're modeling whether a company should enter a new market. The next you're sitting in a hospital break room trying to figure out why wait times keep creeping up. The thread that ties it together is structured thinking on a deadline.
+
+## Consulting Intern Job Market: What the Numbers Say Right Now
+Before picking a firm, it helps to know what the market actually looks like. We track consulting intern postings across US job boards every day. Here's the snapshot as of July 2026.
+Metric
+Value
+Source
+Active consulting intern postings (US)
+1,395
+Adzuna, Jul 2026
+New postings per week
+~370
+Adzuna age-bucket analysis
+Distinct companies hiring
+251+
+Extern job market analysis, 30-day window
+Median intern salary (annualized)
+$52,000
+Extern job market analysis (n=32)
+75th percentile salary
+$81,952
+Extern job market analysis (n=32)
+Full-time consultant mean salary
+$114,808
+Adzuna, Jul 2026
+Salary trend (YoY)
++6.7%
+$107,628 (Jul 2025) → $114,808 (Jul 2026)
+Top skills demanded
+Excel, PowerPoint, SQL, Power BI
+Extern job market analysis skill tags (n=462)
+Workplace split
+71% onsite · 14% hybrid · 13% remote
+Extern job market analysis (n=462)
+Seniority breakdown
+57% entry-level · 42% no experience required
+Extern job market analysis (n=462)
+Top degree fields
+Business, Accounting, Engineering, Finance, CS
+Extern job market analysis (n=462)
+Largest single employer
+Deloitte (150+ intern postings)
+Adzuna company leaderboard
+A few things jump out. First, the entry bar is lower than most students assume: 42% of consulting intern postings require no prior experience, and 57% are tagged entry-level. Second, the workplace picture is still overwhelmingly in-person. Only 13% of consulting internships are fully remote, which is why remote project experience like an Externship can fill a real gap on your resume if you can't relocate for the summer. Third, the skills employers actually screen for are not the ones students spend the most time on. Excel and PowerPoint show up in more job descriptions than case-prep frameworks do.
+On the salary side, consulting interns earn a median of $52,000 annualized, with top-quartile roles pushing past $82,000. For context, full-time management consultants average $114,808, up 6.7% from $107,628 a year ago, which makes consulting one of the faster-growing salary tracks in professional services right now.
+Profile Match · Extern Data
+
+## Could You Get In at a Top Consulting Firm? Compare Your Profile
+Based on 143 consulting interns at top consulting firms from the classes of 2025 and 2026 (public LinkedIn profiles, aggregated). Six questions, under a minute.
+
+## Which summer are you applying for?
+Recruiting timelines differ by class year, so we compare you with the right group.
+
+## Which group is your school closest to?
+Firms recruit on campus in tiers. We match you against admits from schools like yours.
+
+## Is your major business, finance, economics or management?
+Major is not a hard filter, but it shifts how much your coursework has to prove.
+
+## How many internships, externships or research positions have you held so far?
+Count anything with a real employer, mentor or principal investigator attached. Retail and food service do not count.
+
+## Has any of that experience been consulting-, finance- or research-related?
+Consulting, finance, research or analyst roles at any size of firm.
+
+## Are you in a consulting club, case competition team or business fraternity?
+Case competitions are where most consulting admits get their first structured-problem reps.
+Aggregated from public LinkedIn profiles of people who held the internship. No individual profile is shown. Read the full consulting intern profile analysis and the cross-industry study of 2,500+ intern profiles .
+
+## How Are the Top Consulting Firms Ranked and Tiered?
+The consulting world sorts into three rough tiers, and knowing them saves you from treating every firm as the same. The tiers track prestige, scale, and how specialized the work gets. Rankings like the Vault Consulting 50 measure that prestige by how people inside the industry rate each firm, so it's reputation, not revenue.
+So how do the tiers actually stack up on the things students care about? Here's the quick comparison: how selective each tier is, how big the firms are, the work you'd do, and who each one tends to fit.
+Tier
+Example Firms
+Prestige & Selectivity
+Scale
+Typical Work
+Best For
+MBB (top tier)
+McKinsey, Bain, BCG
+Highest; ~1% acceptance
+Large, global
+C-suite strategy, hardest problems
+Maximum brand and exit options
+Big Four advisory
+Deloitte, PwC, EY, KPMG
+High; far more open
+Largest ($220B+ combined)
+Strategy, tech, operations, risk
+More entry points and variety
+Boutique / specialist
+Oliver Wyman, L.E.K., Analysis Group
+Varies; respected in niche
+Small to mid
+One deep domain
+Early responsibility and focus
+Most students aim at one tier and apply broadly inside it. If you want to see how these firms actually recruit, our MBB recruiting guide walks through the process step by step.
+
+## Who Are the MBB Firms (McKinsey, Bain, BCG)?
+MBB stands for McKinsey & Company, Bain & Company, and Boston Consulting Group, the three most prestigious management consulting firms in the world. They've topped the Vault Consulting 50 every single year since 2018, and their combined 2025 revenue sits near $36 billion. They also take on the hardest, most senior problems, which is part of why acceptance rates hover around 1%.
+What you get at MBB is brand and exit options. The name opens doors into private equity, startups, and corporate leadership down the line. What you pay for it is intensity. Long hours, and a learning curve that starts steep on day one and stays there for a while.
+
+## How the three differ
+They're not interchangeable, and treating them that way is a rookie move. McKinsey is the largest and most global, known for C-suite strategy and a deep public-sector practice. Bain is famous for a tight, almost clubby culture and heavy private equity work. BCG sits between them, with a reputation for cutting-edge, idea-first strategy. The interest is real, too. Deloitte, EY, PwC, McKinsey, and KPMG all rank among the dozen companies students most want to see show up on our platform.
+
+## What Are the Big Four Consulting Firms (Deloitte, PwC, EY, KPMG)?
+The Big Four are Deloitte, PwC, EY, and KPMG, originally the world's largest accounting and audit firms, now also among the biggest consulting employers. Their combined FY2025 revenue topped $220 billion. People often search "the big 4 accounting firms" and "big 4 consulting firms" like they're two different things. They're the same four companies. Audit is the heritage business. Consulting and advisory are the arms growing fastest.
+Each one runs a serious strategy practice:
+• Deloitte: the largest of the four, with a sprawling consulting and technology practice.
+• PwC Strategy&: the strategy arm rebuilt from the old Booz & Company.
+• EY-Parthenon: EY's strategy unit, strong on deals and transactions.
+• KPMG Advisory: known for risk, deals, and audit-adjacent advisory work.
+The trade against MBB is reach over selectivity. The Big Four hire far more people, which means more ways in if an MBB offer doesn't land. The numbers bear this out: Deloitte alone lists 150+ consulting intern openings on any given day, making it the single largest consulting intern employer in our tracking. Across all four firms, they also dominate adjacent roles. Deloitte and EY rank first and second for data scientist postings nationwide (1,300+ and 900+ respectively), a sign of how far beyond traditional audit these firms have moved. Krishna Chandana, one of our students, used a Schreiber Foods externship to pivot industries and landed at Accenture. Proof that real project experience can crack these doors open, even without the classic path. If the Big Four are your target, our Big Four internship guide covers their specific timelines.
+
+## What About Boutique and Specialist Consulting Firms?
+Boutiques are smaller firms that go deep in one domain instead of wide across all of them. They're where you go when you already know what you love, or when you want real responsibility sooner rather than later. And the space moves fast. In the 2026 rankings, the Analysis Group, a Boston firm focused on economics and law, jumped from 8th all the way to 3rd.
+Specialists cluster by domain. Strategy boutiques like Oliver Wyman and L.E.K. go head to head with MBB on focused work. Tech and IT shops sit close to engineering. Cybersecurity, data analytics, and healthcare each have their own respected names. Here's a snapshot of the main specialty lanes and what the work actually looks like.
+Specialty
+Representative Firms
+What the Work Involves
+Strategy
+Oliver Wyman, L.E.K., Roland Berger
+Focused market-entry, growth, and pricing decisions
+Technology / IT
+Accenture, Slalom
+Systems, digital transformation, implementation
+Cybersecurity
+Big Four cyber arms, specialist shops
+Risk assessment, defense strategy, compliance
+Data & analytics
+Analysis Group, data-focused boutiques
+Economic modeling, analytics, expert testimony
+Healthcare
+Health-focused practices and boutiques
+Operations, patient flow, payer and provider strategy
+Is a specialty like cybersecurity quietly calling you? It pays to understand the field before you commit. Our guide to building a cybersecurity career is a solid place to start. You can also test-drive the analytics side of consulting with a business intelligence Externship at Wayfair before you commit to a lane.
+
+## How Do You Choose the Right Consulting Firm for You?
+Pick the firm that matches the work and life you actually want, not just the most famous logo. Prestige fades fast when you're still at your desk at 9pm. The cleanest way to sort yourself is to weigh four things against each other.
+• Type of work: broad strategy (MBB, Big Four strategy arms) or one deep specialty (boutiques)?
+• Learning curve vs. responsibility: big firms give you structure and training; boutiques throw you in sooner.
+• Prestige vs. lifestyle: the most selective firms usually ask for the most hours.
+• Exit options: MBB opens the widest doors later, but specialists build rare, valuable expertise.
+Money matters too, and it swings a lot by firm and city. Consulting intern salaries range from $32,500 at the 25th percentile to $82,000 at the 75th, with a median around $52,000 annualized. Full-time management consultants average $114,808, up 6.7% year-over-year, putting consulting among the fastest-growing salary tracks in professional services. If pay is what's driving your list, stack it against other routes in our roundup of the highest-paying finance jobs . Here's the pattern we keep seeing: the students who choose well are almost always the ones who tried the work first instead of guessing at it from the outside.
+
+## What Skills Do Consulting Firms Actually Look For?
+Students spend hundreds of hours on case prep, but what do consulting job descriptions actually ask for? We analyzed 800+ consulting and strategy intern postings across 250+ companies to find out. The answer might surprise you: the most-screened skills are tools, not frameworks.
+Top skills in consulting intern job descriptions
+Skill frequency across 800+ consulting & strategy intern postings · US job boards, July 2026
+Method: automated skill-tag extraction from 800+ consulting and strategy intern postings (462 consulting intern + 335 strategy intern) across US job boards, 30-day window ending July 2026. Skill variants merged (e.g., "Microsoft Excel" + "Excel"). Case-prep and behavioral skills appear in interviews, not JD tags.
+The pattern is clear: consulting firms screen for Excel fluency and presentation ability first, analytical tools like SQL and Power BI second, and case-style problem-solving shows up in interviews, not in the job description filter. If your resume doesn't mention Excel and PowerPoint, many ATS systems won't surface you to a recruiter, no matter how polished your case-prep is.
+
+## What Degree Do You Need?
+You don't need a business degree to break into consulting, but it helps. Here's what the job descriptions actually list as preferred fields.
+Preferred degree fields in consulting intern postings
+Degree fields listed across 800+ consulting & strategy intern postings · US job boards, July 2026
+Method: degree-field tags from the same 800+ postings. Many JDs list multiple preferred fields. Variants merged where applicable.
+Engineering, computer science, and economics majors all show up in the data — consulting firms value quantitative training regardless of the department it came from. If you're a non-business major wondering whether consulting is open to you, the data says yes, especially if you can demonstrate the analytical skills through project work. A Corporate Strategy Externship or a business intelligence project puts those skills on your resume in terms hiring managers recognize.
+
+## How Do Students Actually Break Into These Firms?
+You break in with three things. Sharp problem-solving, clear communication, and proof you can do the work. A relevant major helps, but firms care a lot more about how you think than what your diploma says. And yes, they hire undergraduates, mostly into analyst and associate-consultant roles through campus recruiting.
+This is where most of the real prep lives, and it deserves its own playbook instead of a rushed paragraph at the bottom of a list. For the full timeline and application strategy, head to our 2027 consulting recruiting guide . The one move you can make today is building something real. A Corporate Strategy Externship gives you a concrete project to talk about in an interview, and that matters more than you'd think when 77% of Extern task submissions already meet or beat professional expectations.
+Ready to get hands-on? Explore all Externships and find a project that looks like the consulting work you actually want to do.
+
+## Quick Reference: Every Firm in This Guide, With Links
+Here's the full lineup in one place. Every firm named above, sorted by tier, with what it's best known for and a direct link to its careers page so you can dig in or set up job alerts.
+Firm
+Tier
+Known For
+Careers
+McKinsey & Company
+MBB
+C-suite strategy, global reach, public sector
+mckinsey.com/careers
+Bain & Company
+MBB
+Tight culture, private equity work
+bain.com/careers
+Boston Consulting Group
+MBB
+Idea-driven, cutting-edge strategy
+careers.bcg.com
+Deloitte
+Big Four
+Largest of the four; broad consulting and tech
+deloitte.com/careers
+PwC (Strategy&)
+Big Four
+Strategy arm built from Booz & Company
+pwc.com/careers
+EY (EY-Parthenon)
+Big Four
+Deals and transactions strategy
+ey.com/careers
+KPMG
+Big Four
+Risk, deals, audit-adjacent advisory
+kpmg.com/careers
+Oliver Wyman
+Boutique / Strategy
+Focused strategy, competes with MBB
+oliverwyman.com/careers
+L.E.K. Consulting
+Boutique / Strategy
+Strategy and M&A advisory
+lek.com/careers
+Roland Berger
+Boutique / Strategy
+European-rooted global strategy firm
+rolandberger.com/join
+Analysis Group
+Boutique / Specialist
+Economics, law, and expert testimony
+analysisgroup.com/careers
+Accenture
+Specialist / Tech
+Largest pure-play; digital and IT transformation
+accenture.com/careers
+Slalom
+Specialist / Tech
+Technology and business consulting
+slalom.com/careers
+
+## Frequently Asked Questions
+
+## What are the top 3 consulting firms?
+The top three are McKinsey, Bain, and Boston Consulting Group, known together as MBB. They have topped the Vault Consulting 50 every year since 2018 and are considered the most prestigious management consulting firms, with acceptance rates near 1%.
+
+## Are the Big Four consulting firms as prestigious as MBB?
+Not quite, but they're close on many projects. Deloitte, PwC, EY, and KPMG are far larger by revenue and headcount, and their strategy arms like Strategy& and EY-Parthenon compete with MBB. MBB still leads on CEO-level strategy mandates.
+
+## Do consulting firms hire undergraduates?
+Yes. Most top firms hire undergraduates into analyst or associate-consultant roles and run dedicated campus recruiting. A relevant degree helps, but firms care more about problem-solving, communication, and demonstrated experience than your exact major.
+
+## What's the difference between strategy and management consulting?
+Strategy consulting focuses on high-level decisions like market entry and growth. Management consulting is broader, covering operations, organization, and implementation. MBB firms do both, while some boutiques specialize narrowly in strategy, technology, or one industry.
+
+## What do you need to break into a top consulting firm?
+You need strong analytical skills, clear communication, and evidence you can solve real problems. A consulting-style resume, networking, and hands-on project experience matter more than prestige alone. Building a real project early is one way to stand out before recruiting begins.
+
+## About the Author
+Bifei Wang has spent 17 years focused on human flow and the growth of young professionals, spanning international education, career training and coaching, and recruitment process outsourcing. Over 7 years at Extern, he has had one-on-one sessions with thousands of students exploring careers in consulting, finance, tech, marketing, and data, giving him a firsthand view of how the job market has shifted for early-career professionals and what it actually takes to break in.
+
+## Continue Reading
+
+## Is CompTIA A+ Worth It in 2026? Cost, Jobs, Pros and Cons, and What to Do Next
+
+## Investment Banking Interview Questions: Technicals, Fit, and How to Walk Through a DCF
+
+## 40 Informational Interview Questions (and How to Ask for One)
+
+## Ready to get started?

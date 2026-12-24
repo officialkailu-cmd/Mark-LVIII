@@ -1,0 +1,2 @@
+- [02:33] Task started: Identify key strategies to acquire a major consulting firm as a client in Tamil.
+- [02:33] Key components needed: Research, Outreach (networking/proposals), Pain points, Success stories, Actionable steps in Tamil.

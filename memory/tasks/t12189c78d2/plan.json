@@ -1,0 +1,20 @@
+{
+ "goal": "Analyze all code files in the folder '~/Desktop/Project Aura/AURA' to understand their contents and project architecture.",
+ "language": "Tamil",
+ "complete": "An overview of all files in the directory, their contents, and how the overall project functions together.",
+ "subqs": [
+  {
+   "id": 1,
+   "q": "List files in the target directory",
+   "queries": [
+    "ls ~/Desktop/Project Aura/AURA"
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  }
+ ]
+}

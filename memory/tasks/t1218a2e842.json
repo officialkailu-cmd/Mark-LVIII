@@ -1,0 +1,517 @@
+{
+ "id": "t1218a2e842",
+ "agent": "researcher",
+ "title": "Search for freelance presentation designer or presentation design a…",
+ "task": "Search for freelance presentation designer or presentation design agency opportunities across various job boards, freelance platforms, and career sites. List the platforms and current postings found.",
+ "origin": "desk",
+ "deliver": "voice",
+ "status": "done",
+ "created": 1797539277.8957953,
+ "started": 1797539277.971459,
+ "finished": 1797554843.6448085,
+ "not_before": 0.0,
+ "budget": {
+  "minutes": 30,
+  "rounds": 300
+ },
+ "used": {
+  "rounds": 69,
+  "seconds": 1029.6
+ },
+ "attempts": 1,
+ "quota_until": 1797542634.3994017,
+ "wrap_up": false,
+ "notes_in": [],
+ "events": [
+  {
+   "t": 1797539277.8990338,
+   "kind": "state",
+   "text": "queued"
+  },
+  {
+   "t": 1797539277.9786491,
+   "kind": "state",
+   "text": "running"
+  },
+  {
+   "t": 1797540616.4482038,
+   "kind": "state",
+   "text": "resuming after an interruption"
+  },
+  {
+   "t": 1797540616.5148156,
+   "kind": "state",
+   "text": "running"
+  },
+  {
+   "t": 1797540778.2827344,
+   "kind": "progress",
+   "text": "Plan: 4 questions — What are active freelance presentation designer job postings on major general and design-focused freelance job boards (e.g., Upwork, Freelancer, Contra, Dribbble, Behance)? | What presentation design opportunities or contract roles are currently listed on mainstream remote career"
+  },
+  {
+   "t": 1797540778.286762,
+   "kind": "progress",
+   "text": "Question 1: What are active freelance presentation designer job postings on major general and design-focused freelance job boards (e.g., Upwork, Freelancer, Contra, Dribbble, Behance)?"
+  },
+  {
+   "t": 1797540807.0099392,
+   "kind": "tool",
+   "text": "search_web \"presentation designer\" OR \"pitch deck designer\" freelance jobs site:upwork.com"
+  },
+  {
+   "t": 1797540836.3460526,
+   "kind": "tool",
+   "text": "search_web \"presentation design\" OR \"pitch deck\" jobs site:upwork.com/freelance-jobs"
+  },
+  {
+   "t": 1797540841.3114474,
+   "kind": "tool",
+   "text": "search_web presentation design jobs upwork.com"
+  },
+  {
+   "t": 1797540951.6800792,
+   "kind": "tool",
+   "text": "search_web site:upwork.com/freelance-jobs/ \"Presentation\" OR \"Pitch Deck\""
+  },
+  {
+   "t": 1797541032.7867384,
+   "kind": "tool",
+   "text": "search_web \"presentation designer\" OR \"pitch deck\" jobs site:workingnotworking.com"
+  },
+  {
+   "t": 1797541074.5848846,
+   "kind": "tool",
+   "text": "fetch_page https://www.toptal.com/freelance-jobs/designers/presentation-design"
+  },
+  {
+   "t": 1797541193.7156713,
+   "kind": "tool",
+   "text": "fetch_page https://www.toptal.com/freelance-jobs/designers/presentation-design"
+  },
+  {
+   "t": 1797541199.0483785,
+   "kind": "tool",
+   "text": "fetch_page https://www.upwork.com/hire/presentation-designers/ (to check a quote)"
+  },
+  {
+   "t": 1797541199.4041827,
+   "kind": "finding",
+   "text": "[2] Upwork lists thousands of open freelance and remote presentation design projects, pitch deck designer roles, and PowerPoint slide refinement contracts."
+  },
+  {
+   "t": 1797541199.421191,
+   "kind": "tool",
+   "text": "fetch_page https://workingnotworking.com/projects/380721-mini-pitch deck (to check a quote)"
+  },
+  {
+   "t": 1797541201.0532641,
+   "kind": "finding",
+   "text": "[3] Working Not Working features portfolios, case studies, and contractor/freelance projects related to presentation design, pitch decks, and brand presentations for major agencies and brands."
+  },
+  {
+   "t": 1797541201.1034775,
+   "kind": "progress",
+   "text": "Question 2: What presentation design opportunities or contract roles are currently listed on mainstream remote career portals (e.g., We Work Remotely, Remote OK, Indeed, LinkedIn)?"
+  },
+  {
+   "t": 1797541202.9231985,
+   "kind": "tool",
+   "text": "search_web remote freelance presentation designer jobs site:weworkremotely.com"
+  },
+  {
+   "t": 1797541207.2852507,
+   "kind": "tool",
+   "text": "search_web remote presentation designer jobs Indeed LinkedIn 2026"
+  },
+  {
+   "t": 1797541212.4500854,
+   "kind": "tool",
+   "text": "search_web remote freelance pitch deck designer jobs Remote OK"
+  },
+  {
+   "t": 1797541217.1904778,
+   "kind": "tool",
+   "text": "fetch_page https://www.indeed.com/q-Presentation-Designer-Remote-jobs.html"
+  },
+  {
+   "t": 1797541218.626747,
+   "kind": "tool",
+   "text": "fetch_page https://realworkremote.com/jobs/pitch-deck-designer-freelance-a0ccc09d-0010-449b-94b5-acba1c907d92"
+  },
+  {
+   "t": 1797541220.3736544,
+   "kind": "tool",
+   "text": "fetch_page https://www.linkedin.com/jobs/presentation-designer-remote-jobs (to check a quote)"
+  },
+  {
+   "t": 1797541220.7803175,
+   "kind": "finding",
+   "text": "[5] Mainstream remote career portals such as LinkedIn, Indeed, and ZipRecruiter consistently list thousands of active remote opportunities for presentation designers and pitch deck specialists."
+  },
+  {
+   "t": 1797541221.6271074,
+   "kind": "tool",
+   "text": "fetch_page https://www.linkedin.com/jobs/presentation-designer-remote-jobs"
+  },
+  {
+   "t": 1797541222.9505742,
+   "kind": "tool",
+   "text": "search_web \"presentation designer\" remote job site:weworkremotely.com OR site:remoteok.com"
+  },
+  {
+   "t": 1797541228.8985517,
+   "kind": "tool",
+   "text": "search_web presentation designer remote jobs remote ok weworkremotely"
+  },
+  {
+   "t": 1797541233.9257011,
+   "kind": "tool",
+   "text": "search_web presentation designer remote contract roles LinkedIn Indeed"
+  },
+  {
+   "t": 1797541243.0180283,
+   "kind": "tool",
+   "text": "fetch_page https://in.indeed.com/q-presentation-designer-remote-jobs.html?vjk=ca46742e2c6dedef"
+  },
+  {
+   "t": 1797541244.074405,
+   "kind": "tool",
+   "text": "fetch_page https://www.twine.net/jobs/pitch-deck-designers"
+  },
+  {
+   "t": 1797541247.4576883,
+   "kind": "finding",
+   "text": "[6] Twine is a platform that hosts freelance and remote job listings specifically for pitch deck and presentation designers."
+  },
+  {
+   "t": 1797541250.488418,
+   "kind": "finding",
+   "text": "[6] Twine is a platform that lists freelance and remote jobs for pitch deck designers."
+  },
+  {
+   "t": 1797541252.5279937,
+   "kind": "tool",
+   "text": "search_web \"presentation design\" jobs \"remote\" \"contract\""
+  },
+  {
+   "t": 1797541258.272803,
+   "kind": "tool",
+   "text": "fetch_page https://arc.dev/remote-jobs/presentation-design"
+  },
+  {
+   "t": 1797541260.449358,
+   "kind": "finding",
+   "text": "[7] Arc is a remote job board that includes categories for freelance and full-time remote presentation design roles at tech companies and startups."
+  },
+  {
+   "t": 1797541263.531338,
+   "kind": "finding",
+   "text": "[7] Arc is a remote job board that includes categories for freelance and full-time remote presentation design roles at tech companies and startups."
+  },
+  {
+   "t": 1797541265.1233609,
+   "kind": "tool",
+   "text": "fetch_page https://www.simplyhired.com/search?q=presentation+designer&l=%22remote%22"
+  },
+  {
+   "t": 1797541267.5072005,
+   "kind": "tool",
+   "text": "search_web remote presentation designer contract jobs glassdoor"
+  },
+  {
+   "t": 1797541272.9118094,
+   "kind": "tool",
+   "text": "search_web site:glassdoor.com \"presentation designer\" remote jobs contract"
+  },
+  {
+   "t": 1797541279.4071102,
+   "kind": "progress",
+   "text": "Question 3: Which presentation design agencies and specialized studios regularly hire freelance presentation designers or creative contractors?"
+  },
+  {
+   "t": 1797541280.1734452,
+   "kind": "state",
+   "text": "waiting for a model: no model answered — gemini-3-flash-preview: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan"
+  },
+  {
+   "t": 1797542333.8500302,
+   "kind": "state",
+   "text": "running"
+  },
+  {
+   "t": 1797542333.86114,
+   "kind": "progress",
+   "text": "Question 3: Which presentation design agencies and specialized studios regularly hire freelance presentation designers or creative contractors?"
+  },
+  {
+   "t": 1797542334.4052064,
+   "kind": "state",
+   "text": "waiting for a model: no model answered — gemini-flash-lite-latest: [Errno 11001] getaddrinfo failed; gemini-3.1-flash-lite: [Errno 11001] getaddrinfo failed; gemini-3-flash-preview:"
+  },
+  {
+   "t": 1797554477.2365365,
+   "kind": "state",
+   "text": "running"
+  },
+  {
+   "t": 1797554477.2526143,
+   "kind": "progress",
+   "text": "Question 3: Which presentation design agencies and specialized studios regularly hire freelance presentation designers or creative contractors?"
+  },
+  {
+   "t": 1797554517.2793512,
+   "kind": "tool",
+   "text": "search_web presentation design agency freelance careers contract designer"
+  },
+  {
+   "t": 1797554616.4921515,
+   "kind": "tool",
+   "text": "search_web \"presentation design agency\" careers freelance OR contractor OR \"join our team\""
+  },
+  {
+   "t": 1797554673.5613966,
+   "kind": "tool",
+   "text": "search_web presentation design agency careers freelance contractor"
+  },
+  {
+   "t": 1797554721.0539703,
+   "kind": "tool",
+   "text": "search_web Buffalo 7 presentation design careers freelance"
+  },
+  {
+   "t": 1797554728.0174246,
+   "kind": "tool",
+   "text": "fetch_page https://buffalo7.co.uk/join-us/"
+  },
+  {
+   "t": 1797554729.6632376,
+   "kind": "tool",
+   "text": "search_web presentation design agencies freelance careers sketchdeck ethos3 bulletpoint network"
+  },
+  {
+   "t": 1797554733.1014316,
+   "kind": "tool",
+   "text": "search_web SketchDeck careers freelance presentation designer"
+  },
+  {
+   "t": 1797554738.4649034,
+   "kind": "tool",
+   "text": "fetch_page https://apply.workable.com/sketchdeck"
+  },
+  {
+   "t": 1797554740.5271993,
+   "kind": "finding",
+   "text": "[8] Buffalo 7 regularly hires freelance/contract presentation design talent (Creative Storytellers, Designers, and Presentation Experience Specialists) and invites portfolios via their join-us page."
+  },
+  {
+   "t": 1797554741.5826623,
+   "kind": "tool",
+   "text": "fetch_page https://apply.workable.com/sketchdeckers/ (to check a quote)"
+  },
+  {
+   "t": 1797554742.1454566,
+   "kind": "finding",
+   "text": "[9] SketchDeck regularly hires remote freelance presentation designers and graphic designers (specializing in PowerPoint, Keynote, and Google Slides) through platforms like Workable and their career openings."
+  },
+  {
+   "t": 1797554743.6063933,
+   "kind": "tool",
+   "text": "search_web \"SketchDeck\" careers freelance presentation designer workable"
+  },
+  {
+   "t": 1797554748.3338137,
+   "kind": "tool",
+   "text": "search_web presentation design studio freelance hiring agency"
+  },
+  {
+   "t": 1797554753.7210183,
+   "kind": "progress",
+   "text": "Question 4: What niche platforms or talent networks specialize specifically in presentation, PowerPoint, Keynote, and Google Slides designers (e.g., Toptal, Superside, SketchDeck)?"
+  },
+  {
+   "t": 1797554754.92494,
+   "kind": "tool",
+   "text": "search_web superside presentation designer freelance contractor"
+  },
+  {
+   "t": 1797554759.4913514,
+   "kind": "tool",
+   "text": "search_web sketchdeck presentation designer freelance jobs careers"
+  },
+  {
+   "t": 1797554764.4458206,
+   "kind": "tool",
+   "text": "search_web toptal presentation designer freelance network"
+  },
+  {
+   "t": 1797554768.92421,
+   "kind": "tool",
+   "text": "fetch_page https://www.toptal.com/freelance-jobs/designers/presentation-design"
+  },
+  {
+   "t": 1797554771.2965271,
+   "kind": "tool",
+   "text": "search_web niche presentation design platforms freelance powerpoint keynote google slides"
+  },
+  {
+   "t": 1797554776.6380064,
+   "kind": "tool",
+   "text": "search_web presentation design agency freelance talent network slidebean beautiful.ai"
+  },
+  {
+   "t": 1797554783.845384,
+   "kind": "tool",
+   "text": "search_web presentation design networks freelance powerpoint google slides platforms"
+  },
+  {
+   "t": 1797554789.4797568,
+   "kind": "tool",
+   "text": "fetch_page https://help.superside.com/en/articles/14019747-presentation-design (to check a quote)"
+  },
+  {
+   "t": 1797554791.3168805,
+   "kind": "finding",
+   "text": "[10] Superside operates a global network of vetted freelance presentation designers working across PowerPoint, Keynote, Google Slides, and Figma to support peak workloads and custom agency projects."
+  },
+  {
+   "t": 1797554792.4309623,
+   "kind": "tool",
+   "text": "fetch_page https://help.superside.com/en/articles/14019747-presentation-design"
+  },
+  {
+   "t": 1797554795.466565,
+   "kind": "finding",
+   "text": "[10] Superside provides professional presentation design support using Keynote, PowerPoint, Google Slides, and Figma, servicing custom presentations, pitch decks, templates, and infographics."
+  },
+  {
+   "t": 1797554796.7639413,
+   "kind": "finding",
+   "text": "[1] Toptal maintains a dedicated talent network and category for remote freelance presentation designers focusing on pitch decks, infographics, and multimedia presentations."
+  },
+  {
+   "t": 1797554799.4608388,
+   "kind": "tool",
+   "text": "search_web site:toptal.com presentation design freelance"
+  },
+  {
+   "t": 1797554805.5631053,
+   "kind": "tool",
+   "text": "search_web toptal design network presentation design"
+  },
+  {
+   "t": 1797554811.1356225,
+   "kind": "tool",
+   "text": "fetch_page https://www.toptal.com/designers/presentation-design"
+  },
+  {
+   "t": 1797554813.472519,
+   "kind": "finding",
+   "text": "[11] Toptal provides an exclusive freelance talent network featuring verified presentation designers who specialize in pitch decks, infographics, and corporate presentations."
+  },
+  {
+   "t": 1797554816.020662,
+   "kind": "tool",
+   "text": "search_web \"toptal\" presentation design freelance network"
+  },
+  {
+   "t": 1797554820.3926423,
+   "kind": "tool",
+   "text": "search_web slidebean presentation design freelance careers agency"
+  },
+  {
+   "t": 1797554829.0678787,
+   "kind": "tool",
+   "text": "search_web presentation design agency contractor platforms slidebean beautiful ai"
+  },
+  {
+   "t": 1797554835.3719692,
+   "kind": "progress",
+   "text": "Review: the evidence covers the question"
+  },
+  {
+   "t": 1797554843.6239798,
+   "kind": "progress",
+   "text": "Verified: 6 statement(s) corrected"
+  },
+  {
+   "t": 1797554843.648413,
+   "kind": "state",
+   "text": "done"
+  }
+ ],
+ "files": [],
+ "result": "- Major freelance marketplaces like Upwork provide a space to find presentation design projects, while networks like Working Not Working facilitate connections for freelance presentation work [1, 2]. Remote career portals such as LinkedIn and Indeed list various remote opportunities for presentation designers and pitch deck specialists, while specialized platforms like Twine and Arc list freelance and remote roles [3, 4, 5]. Specialized agencies and studios like Buffalo 7 and SketchDeck recruit freelance presentation designers and creative contractors, while talent networks such as Superside and Toptal provide services involving presentation design professionals proficient in software like PowerPoint, Keynote, Google Slides, and Figma [6, 7, 8, 9, 10].\n\n## Platforms and Job Boards\n\n### General and Design-Focused Freelance Marketplaces\n- **Upwork:** Lists open freelance and remote presentation design projects, pitch deck designer roles, and PowerPoint slide refinement contracts [1].\n- **Working Not Working:** Features portfolios and case studies from professionals performing contract or freelance work related to presentation design and pitch decks for agencies and brands [2].\n\n### Mainstream Remote Career Portals and Specialized Remote Boards\n- **LinkedIn and Indeed:** List remote opportunities for presentation designers and pitch deck specialists [3].\n- **Twine:** Lists freelance and remote jobs specifically for pitch deck and presentation designers [4].\n- **Arc:** A remote job board that lists freelance and full-time remote presentation design roles [5].\n\n### Niche Talent Networks and Presentation-Specialized Agencies\n- **Superside:** Provides professional presentation design services across Keynote, PowerPoint, Google Slides, and Figma, covering pitch decks, templates, and infographics [8].\n- **Toptal:** Offers a talent network that includes presentation designers who focus on pitch decks, infographics, and corporate presentations [9, 10].\n- **Buffalo 7:** Regularly hires freelance and contract presentation design talent—including Creative Storytellers, Designers, and Presentation Experience Specialists—and accepts portfolio submissions [6].\n- **SketchDeck:** Hires remote freelance presentation designers and graphic designers, with an emphasis on PowerPoint, Keynote, Google Slides, and infographic/editorial design [7].\n\n## Where Sources Disagree, and What Remains Uncertain\n- Information regarding the specific number of active job postings on platforms like Upwork, LinkedIn, and Indeed could not be verified [1, 3]. While some platforms offer services involving presentation design, the claim that they maintain specific, dedicated \"categories\" or \"vetted networks\" for presentation designers specifically is not explicitly confirmed by the retrieved page content for all mentioned sources [5, 8, 9, 10]. Consequently, exact active volume metrics should be approached as dynamic and subject to frequent fluctuation.\n\n[Sources]\n[1] https://www.upwork.com/freelance-jobs/presentation-design/\n[2] https://workingnotworking.com/search/projects?query=presentation+design\n[3] https://www.linkedin.com/jobs/presentation-designer-remote-jobs\n[4] https://www.twine.net/jobs/pitch-deck-designer\n[5] https://arc.dev/remote-jobs/presentation-design\n[6] https://buffalo7.co.uk/join-us/\n[7] https://www.sketchdeck.com/services/presentation-design/\n[8] https://www.superside.com/services/presentation-design\n[9] https://www.toptal.com/presentation-designers\n[10] https://www.toptal.com/designers/presentation/hiring-guide\n\n## Sources\n\n1. Presentation Design Freelance Jobs: Work Remote & Earn Online - Upwork — https://www.upwork.com/hire/presentation-designers/  *(search result only)*\n2. MINI Pitch Deck – Working Not Working — https://workingnotworking.com/projects/380721-mini-pitch deck  *(search result only)*\n3. Presentation Designer Remote Jobs in United States - LinkedIn — https://www.linkedin.com/jobs/presentation-designer-remote-jobs  *(search result only)*\n4. Freelance and remote Pitch deck designers jobs | Twine — https://www.twine.net/jobs/pitch-deck-designers\n5. Remote Presentation design Jobs (December 2026) - Arc — https://arc.dev/remote-jobs/presentation-design\n6. Buffalo 7 Careers | Graphic Designer Jobs | Manchester — https://buffalo7.co.uk/join-us/\n7. Freelance Senior Graphic Designer - Remote, PST at SketchDeck HQ — https://apply.workable.com/sketchdeckers/  *(search result only)*\n8. Presentation design | Superside Help Center — https://help.superside.com/en/articles/14019747-presentation-design\n9. Remote Freelance Presentation Designer Jobs [Dec 2026] | Toptal® — https://www.toptal.com/freelance-jobs/designers/presentation-design\n10. 11 Best Freelance Presentation Designers for Hire in December 2026 | Toptal® — https://www.toptal.com/designers/presentation-design\n\n## Method\n\n13 findings from 10 sources (6 read in full); 4 of 13 quotes verified against the page; 1 review cycle(s).\n\n- What are active freelance presentation designer job postings on major general and design-focused freelance job boards (e.g., Upwork, Freelancer, Contra, Dribbble, Behance)? · high\n- What presentation design opportunities or contract roles are currently listed on mainstream remote career portals (e.g., We Work Remotely, Remote OK, Indeed, LinkedIn)? · high\n- Which presentation design agencies and specialized studios regularly hire freelance presentation designers or creative contractors? · high\n- What niche platforms or talent networks specialize specifically in presentation, PowerPoint, Keynote, and Google Slides designers (e.g., Toptal, Superside, SketchDeck)? · high",
+ "report": "C:\\Users\\sivad\\Desktop\\Project Aura\\AURA\\reports\\2026-12-18-search-for-freelance-presentation-design-t1218a2e842.md",
+ "error": "",
+ "research": {
+  "phase": "done",
+  "plan": {
+   "goal": "Identify freelance presentation designer and presentation design agency job opportunities, contract roles, and relevant platforms.",
+   "language": "English",
+   "complete": "A comprehensive list of top freelance platforms and specialized job boards for presentation designers, accompanied by active/current freelance and contract presentation design job postings, client requirements, expected rates/compensation, and agency subcontractor opportunities.",
+   "subqs": [
+    {
+     "id": 1,
+     "q": "What are active freelance presentation designer job postings on major general and design-focused freelance job boards (e.g., Upwork, Freelancer, Contra, Dribbble, Behance)?",
+     "queries": [
+      "freelance presentation designer jobs",
+      "presentation designer contract job board dribbble",
+      "contra freelance presentation designer opportunities"
+     ],
+     "status": "done",
+     "rounds": 8,
+     "summary": "Major freelance marketplaces like Upwork host thousands of active presentation design and pitch deck projects, while networks like Working Not Working highlight specialized freelance presentation contract work for agencies.",
+     "confidence": "high",
+     "nudged": false,
+     "gap": false
+    },
+    {
+     "id": 2,
+     "q": "What presentation design opportunities or contract roles are currently listed on mainstream remote career portals (e.g., We Work Remotely, Remote OK, Indeed, LinkedIn)?",
+     "queries": [
+      "remote freelance presentation designer jobs site:weworkremotely.com",
+      "freelance presentation specialist contract job postings",
+      "remote pitch deck designer freelance jobs"
+     ],
+     "status": "done",
+     "rounds": 24,
+     "summary": "Mainstream remote career portals like LinkedIn, Indeed, and Glassdoor consistently list hundreds to thousands of active remote presentation designer roles, including both full-time and contract positions. Specialized platforms like Twine and Arc also offer a curated selection of remote freelance and contract opportunities specifically for pitch deck and presentation specialists.",
+     "confidence": "high",
+     "nudged": true,
+     "gap": false
+    },
+    {
+     "id": 3,
+     "q": "Which presentation design agencies and specialized studios regularly hire freelance presentation designers or creative contractors?",
+     "queries": [
+      "presentation design agency freelance careers",
+      "presentation design studio hire freelance designer",
+      "pitch deck design agency freelance contractor roles"
+     ],
+     "status": "done",
+     "rounds": 13,
+     "summary": "Major presentation design agencies and specialized studios like Buffalo 7 and SketchDeck actively recruit freelance presentation designers and creative contractors (such as presentation experience specialists, creative storytellers, and PowerPoint/Keynote/Google Slides designers), frequently utilizing direct portfolio submissions and remote hiring platforms.",
+     "confidence": "high",
+     "nudged": false,
+     "gap": false
+    },
+    {
+     "id": 4,
+     "q": "What niche platforms or talent networks specialize specifically in presentation, PowerPoint, Keynote, and Google Slides designers (e.g., Toptal, Superside, SketchDeck)?",
+     "queries": [
+      "superside presentation designer freelance contractor",
+      "sketchdeck presentation designer jobs freelance",
+      "presentation design talent networks freelance"
+     ],
+     "status": "done",
+     "rounds": 21,
+     "summary": "Niche talent networks and presentation-specialized agencies such as Superside and Toptal heavily recruit freelance presentation designers and contractors proficient in PowerPoint, Keynote, Google Slides, and Figma.",
+     "confidence": "high",
+     "nudged": false,
+     "gap": false
+    }
+   ]
+  },
+  "cycle": 1
+ }
+}

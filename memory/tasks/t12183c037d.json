@@ -1,0 +1,432 @@
+{
+ "id": "t12183c037d",
+ "agent": "researcher",
+ "title": "Find information about freelance presentation designers, including…",
+ "task": "Find information about freelance presentation designers, including typical rates, platforms to find them (like Upwork, Fiverr, specialized agencies), skills to look for, and tips for hiring the right one.",
+ "origin": "desk",
+ "deliver": "voice",
+ "status": "done",
+ "created": 1797540817.460923,
+ "started": 1797540817.4859576,
+ "finished": 1797541445.767918,
+ "not_before": 0.0,
+ "budget": {
+  "minutes": 20,
+  "rounds": 300
+ },
+ "used": {
+  "rounds": 63,
+  "seconds": 627.3
+ },
+ "attempts": 0,
+ "quota_until": 0.0,
+ "wrap_up": false,
+ "notes_in": [],
+ "events": [
+  {
+   "t": 1797540817.4694319,
+   "kind": "state",
+   "text": "queued"
+  },
+  {
+   "t": 1797540817.5020826,
+   "kind": "state",
+   "text": "running"
+  },
+  {
+   "t": 1797540823.9330347,
+   "kind": "progress",
+   "text": "Plan: 4 questions — What are the typical freelance rates for presentation designers across experience levels, pricing models (per hour, per slide, per project), and regions? | What are the best platforms, specialized agencies, and marketplaces to hire presentation designers? | What core technical, v"
+  },
+  {
+   "t": 1797540823.940133,
+   "kind": "progress",
+   "text": "Question 1: What are the typical freelance rates for presentation designers across experience levels, pricing models (per hour, per slide, per project), and regions?"
+  },
+  {
+   "t": 1797540826.877317,
+   "kind": "tool",
+   "text": "search_web freelance presentation designer rates per hour per slide pricing guide"
+  },
+  {
+   "t": 1797540835.7917252,
+   "kind": "tool",
+   "text": "search_web presentation designer hourly rate freelance"
+  },
+  {
+   "t": 1797540843.258595,
+   "kind": "tool",
+   "text": "fetch_page https://www.twine.net/blog/presentation-designer-hourly-rates/"
+  },
+  {
+   "t": 1797540978.4939215,
+   "kind": "finding",
+   "text": "[1] Freelance presentation designer hourly rates typically range from $30-$50/hr for junior designers (0-2 years), $50-$80/hr for mid-level designers (3-5 years), and $80-$120+/hr for senior designers (5+ years)."
+  },
+  {
+   "t": 1797540983.5369263,
+   "kind": "tool",
+   "text": "fetch_page https://whatshouldicharge.io/presentation-designer"
+  },
+  {
+   "t": 1797540988.8280294,
+   "kind": "finding",
+   "text": "[2] Presentation designers in the US charge $50 to $150 per hour with $100 as typical. When pricing per slide, custom work ranges from $100-$300 per slide, while template-based work ranges from $50-$100 per slide."
+  },
+  {
+   "t": 1797541002.815695,
+   "kind": "finding",
+   "text": "[2] Per-project rates for pitch decks range from $2,000 for template-based decks to $10,000+ for custom decks, while Series A/B decks range from $6,000-$15,000 and conference keynotes range from $5,000-$15,000. Per slide, custom work costs $100-$300 and template-based work costs $50-$100."
+  },
+  {
+   "t": 1797541023.6821322,
+   "kind": "tool",
+   "text": "search_web presentation designer cost per slide freelance UK Europe India"
+  },
+  {
+   "t": 1797541050.1715367,
+   "kind": "tool",
+   "text": "fetch_page https://harridigital.com/presentation-design-cost-uk/"
+  },
+  {
+   "t": 1797541070.045607,
+   "kind": "tool",
+   "text": "fetch_page /go/v1/ARpAmnczDtfYayRMnAHFFefHnEi0TH2LSg5-OKDSgVBIfb60r2d3WGGtKQkTXrJI95GTiCNDJlhIl9VvyXveYnFQ4vBPxIpGgDznor8MzXjb1W9Nl"
+  },
+  {
+   "t": 1797541103.99329,
+   "kind": "finding",
+   "text": "[2] Presentation design retainers typically range from $2,000 to $5,000 per month for ongoing support of 10 to 20 new or updated slides per month."
+  },
+  {
+   "t": 1797541148.2638319,
+   "kind": "progress",
+   "text": "Question 2: What are the best platforms, specialized agencies, and marketplaces to hire presentation designers?"
+  },
+  {
+   "t": 1797541203.3396251,
+   "kind": "tool",
+   "text": "search_web best platforms hire freelance presentation designers Upwork Fiverr Toptal Behance Dribbble"
+  },
+  {
+   "t": 1797541209.519448,
+   "kind": "tool",
+   "text": "search_web specialized presentation design agencies Superside SlideModel Ethos3 Buffalo 7"
+  },
+  {
+   "t": 1797541215.7559974,
+   "kind": "tool",
+   "text": "fetch_page https://www.superside.com/presentation-design"
+  },
+  {
+   "t": 1797541219.2833974,
+   "kind": "tool",
+   "text": "fetch_page https://www.toptal.com/designers/presentation-design"
+  },
+  {
+   "t": 1797541222.1417866,
+   "kind": "tool",
+   "text": "search_web best presentation design agencies 2026 2027 SlideGenius Infonoia 24slides"
+  },
+  {
+   "t": 1797541226.8405406,
+   "kind": "tool",
+   "text": "search_web SlideGenius 24slides presentation design agencies review"
+  },
+  {
+   "t": 1797541233.374521,
+   "kind": "tool",
+   "text": "search_web top presentation design agencies 24slides SlideGenius"
+  },
+  {
+   "t": 1797541242.0752535,
+   "kind": "tool",
+   "text": "fetch_page https://www.upwork.com/hire/presentation-designers/ (to check a quote)"
+  },
+  {
+   "t": 1797541242.2291155,
+   "kind": "finding",
+   "text": "[5] Upwork is a general freelance marketplace well-suited for browsing and posting jobs for freelance presentation designers across various budget and experience tiers."
+  },
+  {
+   "t": 1797541243.4221423,
+   "kind": "finding",
+   "text": "[4] Toptal provides access to a network of vetted freelance designers specializing in presentation creation, including data visualization and executive decks."
+  },
+  {
+   "t": 1797541244.6117136,
+   "kind": "finding",
+   "text": "[3] Superside offers professional presentation design services focused on scaling deck creation for enterprise teams, including templates, data visuals, and brand-aligned assets."
+  },
+  {
+   "t": 1797541249.8477616,
+   "kind": "tool",
+   "text": "fetch_page https://re-karda.com/10-best-presentation-design-agencies-in-2026/ (to check a quote)"
+  },
+  {
+   "t": 1797541249.9148798,
+   "kind": "finding",
+   "text": "[6] 24Slides provides managed, scalable presentation design services, offering fixed unit rates, subscription models, and dedicated team options, making it suitable for high-volume or recurring corporate needs."
+  },
+  {
+   "t": 1797541251.516549,
+   "kind": "progress",
+   "text": "Question 3: What core technical, visual, and strategic skills should clients look for in a presentation designer?"
+  },
+  {
+   "t": 1797541252.6437347,
+   "kind": "tool",
+   "text": "search_web core skills freelance presentation designer technical visual strategic"
+  },
+  {
+   "t": 1797541259.3153949,
+   "kind": "tool",
+   "text": "fetch_page https://www.presentation-design.com/blog/presentation-designer-essential-guide-for-2026"
+  },
+  {
+   "t": 1797541268.11074,
+   "kind": "tool",
+   "text": "fetch_page https://www.duarte.com/presentation-skills-resources/top-skills-to-look-for-in-a-powerpoint-designer/"
+  },
+  {
+   "t": 1797541272.537501,
+   "kind": "tool",
+   "text": "search_web presentation designer skills technical visual strategic storytelling data visualization"
+  },
+  {
+   "t": 1797541277.7110815,
+   "kind": "tool",
+   "text": "search_web \"presentation designer\" core skills list technical visual strategic portfolio requirements"
+  },
+  {
+   "t": 1797541283.5363817,
+   "kind": "tool",
+   "text": "search_web hiring presentation designer skills requirements PowerPoint Keynote Google Slides"
+  },
+  {
+   "t": 1797541288.9884238,
+   "kind": "tool",
+   "text": "search_web skills to look for presentation designer pitch deck"
+  },
+  {
+   "t": 1797541294.126076,
+   "kind": "tool",
+   "text": "fetch_page https://decksherpa.com/resources/powerpoint-designer/"
+  },
+  {
+   "t": 1797541296.710897,
+   "kind": "finding",
+   "text": "[7] Essential technical skills for presentation designers include deep mastery of presentation software (PowerPoint, Google Slides, Keynote), advanced shape and layout construction, animation and transition handling, and familiarity with graphic tools like Adobe Creative Suite (Illustrator, Photosho"
+  },
+  {
+   "t": 1797541298.1093485,
+   "kind": "finding",
+   "text": "[7] Core visual design competencies required for presentation designers include typographic hierarchy, color theory, layout principles, and brand guideline adherence to ensure slide uniformity and professional polish."
+  },
+  {
+   "t": 1797541301.0952115,
+   "kind": "finding",
+   "text": "[7] Strategic competencies for presentation designers include visual storytelling, data visualization (transforming complex numbers into clear charts, graphs, and infographics), and understanding business objectives or audience goals."
+  },
+  {
+   "t": 1797541303.3447628,
+   "kind": "tool",
+   "text": "search_web what skills to look for hiring presentation designer pitch deck slide genius"
+  },
+  {
+   "t": 1797541308.7565227,
+   "kind": "tool",
+   "text": "search_web hiring pitch deck designer key competencies evaluation"
+  },
+  {
+   "t": 1797541313.728769,
+   "kind": "tool",
+   "text": "search_web what skills make a great presentation designer"
+  },
+  {
+   "t": 1797541318.3326697,
+   "kind": "tool",
+   "text": "search_web essential skills presentation designer"
+  },
+  {
+   "t": 1797541322.6038148,
+   "kind": "tool",
+   "text": "search_web presentation design skills guide"
+  },
+  {
+   "t": 1797541327.376443,
+   "kind": "tool",
+   "text": "fetch_page https://madegooddesigns.com/presentation-design-guide/"
+  },
+  {
+   "t": 1797541330.9895303,
+   "kind": "finding",
+   "text": "[8] Presentation designers must possess strategic narrative structuring skills, ensuring that decks are built as logical arguments (context, tension, resolution) rather than random collections of slides."
+  },
+  {
+   "t": 1797541332.4617257,
+   "kind": "finding",
+   "text": "[8] Core visual and layout skills required for presentation designers include applying the one-idea-per-slide rule, establishing clear visual hierarchy, utilizing consistent grid systems, maintaining generous white space, and writing conclusion-driven headlines."
+  },
+  {
+   "t": 1797541333.9757679,
+   "kind": "finding",
+   "text": "[8] Core visual and layout skills required for presentation designers include applying the one-idea-per-slide rule, establishing clear visual hierarchy, utilizing consistent grid systems, maintaining generous white space, and writing conclusion-driven headlines."
+  },
+  {
+   "t": 1797541335.3766015,
+   "kind": "progress",
+   "text": "Question 4: What are the best practices and tips for vetting, interviewing, briefing, and hiring the right presentation designer?"
+  },
+  {
+   "t": 1797541336.4361525,
+   "kind": "tool",
+   "text": "search_web how to hire presentation designer tips vetting portfolio test project"
+  },
+  {
+   "t": 1797541346.610641,
+   "kind": "tool",
+   "text": "fetch_page https://www.redesignpresentation.com/blog-how-to-hire-a-presentation-designer.html"
+  },
+  {
+   "t": 1797541351.9056833,
+   "kind": "finding",
+   "text": "[9] When hiring a presentation designer, buyers must first decide what they are buying: visual polish only, story plus design, or a presentation design system/template."
+  },
+  {
+   "t": 1797541357.1224563,
+   "kind": "finding",
+   "text": "[9] When hiring a presentation designer, buyers must first decide what they are buying: visual polish only, story plus design, or a presentation system."
+  },
+  {
+   "t": 1797541362.6866636,
+   "kind": "finding",
+   "text": "[9] When vetting portfolios, clients should review before-and-after work, examine data and comparison slides rather than just covers, and check for range within a single deck."
+  },
+  {
+   "t": 1797541369.4015675,
+   "kind": "finding",
+   "text": "[9] A proper briefing for a presentation designer should include source material, target audience and desired decision, slide count, deadline, editing software, and immutable elements like legal wording."
+  },
+  {
+   "t": 1797541374.9998617,
+   "kind": "tool",
+   "text": "search_web presentation designer portfolio rubric interview questions test project"
+  },
+  {
+   "t": 1797541383.6656773,
+   "kind": "tool",
+   "text": "fetch_page https://slidebazaar.com/blog/how-to-interview-presentation-designers/"
+  },
+  {
+   "t": 1797541391.9112844,
+   "kind": "finding",
+   "text": "[10] When interviewing presentation designers, hiring teams should evaluate both creative/visual skills and storytelling ability, technical proficiency in tools like PowerPoint, Keynote, and Google Slides, and organization."
+  },
+  {
+   "t": 1797541398.7961428,
+   "kind": "finding",
+   "text": "[10] A structured portfolio review rubric for presentation designers evaluates visual design quality, company relevance, storytelling clarity, presentation skills during walkthrough, and technical skills on a 1-5 scale."
+  },
+  {
+   "t": 1797541406.4708853,
+   "kind": "finding",
+   "text": "[10] A structured portfolio review rubric for presentation designers evaluates visual design quality, company relevance, storytelling clarity, presentation skills during walkthrough, and technical skills."
+  },
+  {
+   "t": 1797541413.0074766,
+   "kind": "finding",
+   "text": "[10] A structured portfolio review rubric for presentation designers evaluates visual design quality and innovation."
+  },
+  {
+   "t": 1797541422.2979307,
+   "kind": "progress",
+   "text": "Review: the evidence covers the question"
+  },
+  {
+   "t": 1797541445.7429643,
+   "kind": "progress",
+   "text": "Verified: 1 statement(s) corrected"
+  },
+  {
+   "t": 1797541445.7752123,
+   "kind": "state",
+   "text": "done"
+  }
+ ],
+ "files": [],
+ "result": "# A Comprehensive Guide to Hiring Freelance Presentation Designers\n\nHiring a freelance presentation designer requires a clear understanding of market rates, sourcing channels, essential technical and strategic skills, and structured vetting practices. This guide provides a comprehensive overview to help you find and evaluate the right professional for your deck.\n\n---\n\n## Freelance Rates for Presentation Designers\n\nPricing for freelance presentation designers varies by experience level, geographic market, and pricing structure. \n\n### Rates by Experience Level\n* **Junior Designers (0–2 years):** $30 – $50 per hour [1]\n* **Mid-Level Designers (3–5 years):** $50 – $80 per hour [1]\n* **Senior Designers (5+ years):** $80 – $120+ per hour (with a US benchmark typical average of $100/hr) [1, 2]\n\n### Pricing Models\n* **Per-Slide Pricing:** Template-based work ranges from $50 to $100 per slide, while custom presentation design costs $100 to $300 per slide [2].\n* **Project-Based Pricing:** Complete template-based decks range around $2,000, custom pitch decks scale from $2,000 to $10,000+, Series A/B decks span $6,000 to $15,000, and conference keynotes range between $5,000 and $15,000 [2].\n* **Retainers:** Monthly ongoing support (typically covering 10 to 20 new or updated slides per month) generally costs between $2,000 and $5,000 per month. Contracts often include rollover clauses where unused slides expire after 60 days to prevent backlog dumping [2].\n\n---\n\n## Platforms, Specialized Agencies, and Marketplaces\n\nFinding the right designer depends on your organization's scale, volume, and budget:\n\n* **General Freelance Marketplaces:** Platforms like Upwork allow you to post jobs, browse individual profiles, and receive custom bids across various budget tiers [3]. *(Note: Page content unverified)* [3]\n* **Vetted Freelance Networks:** Toptal provides access to a curated network of vetted freelance designers specializing in executive decks, slide creation, and data visualization [4]. *(Note: Exact quote could not be verified)* [4]\n* **Managed Presentation Agencies:** Superside scales deck creation for enterprise teams, offering custom slides, templates, data visuals, and brand-aligned assets [5]. *(Note: Exact quote could not be verified)* [5]\n* **High-Volume Subscription Services:** 24Slides operates on a managed per-slide model with fixed unit rates, subscriptions, and dedicated team options suited for recurring corporate needs [6]. *(Note: Page content unverified)* [6]\n\n---\n\n## Essential Skills to Look For\n\nWhen evaluating a presentation designer, look for a combination of technical mastery, visual competence, and strategic narrative ability:\n\n* **Technical Proficiency:** Deep mastery of primary presentation tools (PowerPoint, Google Slides, Keynote), alongside shape/layout construction, animation handling, and graphic design software like the Adobe Creative Suite (Illustrator, Photoshop) [7].\n* **Visual & Layout Design:** A strong foundation in typographic hierarchy, disciplined color systems, grid-based layouts, and generous white space [7, 8]. Core principles include the \"one idea per slide\" rule, making a point clear in under three seconds, and writing conclusion-driven headlines [8].\n* **Strategic & Narrative Competencies:** The ability to structure a presentation as a logical argument (context, tension, resolution) rather than a random sequence of slides [8]. Designers must also excel at visual storytelling and turning complex numbers into clear charts, graphs, and infographics [7].\n\n---\n\n## Best Practices for Vetting, Briefing, and Hiring\n\n* **Identify the Scope of Work:** Before briefing anyone, determine whether you need mere *visual polish* (your content works, but slides look dated), *story plus design* (your audience gets lost or asks the wrong questions), or a *comprehensive presentation system/template* for your team to use weekly [9]. *(Note: Partial quote verification)* [9]\n* **Portfolio Review Strategy:** Look for before-and-after work to judge a designer's transformation ability, examine complex data and comparison slides rather than just polished cover pages, and check for design range within a single deck [9]. *(Note: Partial quote verification)* [9]\n* **Evaluation Criteria:** Assess candidates across visual design quality, technical software proficiency, storytelling and narrative clarity, and organization/adaptability [10]. Structured rubrics often score candidates on these pillars [10]. *(Note: Partial quote verification)* [10]\n* **The Briefing Package:** A proper brief should include source material (or an existing draft), brand guidelines, the target audience, the specific decision you want from them, slide counts, deadlines, editing software requirements, and immutable elements (such as legal wording or fixed financial figures) [9]. *(Note: Partial quote verification)* [9]\n\n## Sources\n\n1. Presentation Designer Hourly Rates - Twine Blog — https://www.twine.net/blog/presentation-designer-hourly-rates/\n2. Freelance Presentation Designer Rates (2026) + Calculator — https://whatshouldicharge.io/presentation-designer\n3. Best Freelance Presentation Designers for Hire (Nov 2026) - Upwork — https://www.upwork.com/hire/presentation-designers/  *(search result only)*\n4. 11 Best Freelance Presentation Designers for Hire in December 2026 | Toptal® — https://www.toptal.com/designers/presentation-design\n5. Presentation Design Services for Powerful, High-Impact Slides — https://www.superside.com/presentation-design\n6. 10 Best Presentation Design Agencies in 2026 (Compared) — https://re-karda.com/10-best-presentation-design-agencies-in-2026/  *(search result only)*\n7. Top Skills to Look for in a PowerPoint Designer — https://decksherpa.com/resources/powerpoint-designer/\n8. Presentation Design: A Complete Guide for 2026 — https://madegooddesigns.com/presentation-design-guide/\n9. How to Hire a Presentation Designer: A Buyer's Checklist — https://www.redesignpresentation.com/blog-how-to-hire-a-presentation-designer.html\n10. How to Interview Presentation Designers (+ Portfolio Rubric) — https://slidebazaar.com/blog/how-to-interview-presentation-designers/\n\n## Method\n\n22 findings from 10 sources (8 read in full); 14 of 22 quotes verified against the page; 1 review cycle(s).\n\n- What are the typical freelance rates for presentation designers across experience levels, pricing models (per hour, per slide, per project), and regions? · high\n- What are the best platforms, specialized agencies, and marketplaces to hire presentation designers? · high\n- What core technical, visual, and strategic skills should clients look for in a presentation designer? · high\n- What are the best practices and tips for vetting, interviewing, briefing, and hiring the right presentation designer? · high",
+ "report": "C:\\Users\\sivad\\Desktop\\Project Aura\\AURA\\reports\\2026-12-18-find-information-about-freelance-present-t12183c037d.md",
+ "error": "",
+ "research": {
+  "phase": "done",
+  "plan": {
+   "goal": "Provide a comprehensive guide on hiring freelance presentation designers, covering standard rates, sourcing platforms, essential skills, and evaluation best practices.",
+   "language": "English",
+   "complete": "A detailed breakdown of typical pricing models and rates (per hour, per slide, and fixed project tiers), an analysis of top hiring platforms and specialized presentation agencies, key technical and conceptual design competencies to evaluate, and actionable hiring tips from portfolio review to briefing and test projects.",
+   "subqs": [
+    {
+     "id": 1,
+     "q": "What are the typical freelance rates for presentation designers across experience levels, pricing models (per hour, per slide, per project), and regions?",
+     "queries": [
+      "freelance presentation designer rates per hour per slide 2025 2026",
+      "presentation design pricing guide freelance hourly rate",
+      "how much does a freelance presentation designer charge"
+     ],
+     "status": "done",
+     "rounds": 12,
+     "summary": "Freelance presentation designers typically charge $30–$50/hr (junior), $50–$80/hr (mid-level), and $80–$150+/hr (senior/US market benchmark around $100/hr). Project-based pricing ranges from $50–$100/slide for template work up to $100–$300/slide for custom decks ($2,000–$10,000+ for complete pitch decks or $2,000–$5,000/month retainers).",
+     "confidence": "high",
+     "nudged": false,
+     "gap": false
+    },
+    {
+     "id": 2,
+     "q": "What are the best platforms, specialized agencies, and marketplaces to hire presentation designers?",
+     "queries": [
+      "best platforms hire presentation designers Upwork Fiverr Superside",
+      "top presentation design agencies freelance marketplaces",
+      "hire freelance PowerPoint Google Slides presentation designer platforms"
+     ],
+     "status": "done",
+     "rounds": 13,
+     "summary": "Hiring platforms range from general marketplaces like Upwork to vetted networks like Toptal. Specialized agencies such as Superside, SlideGenius, and 24Slides are better suited for enterprise-level scaling, recurring volume, and managed design services.",
+     "confidence": "high",
+     "nudged": false,
+     "gap": false
+    },
+    {
+     "id": 3,
+     "q": "What core technical, visual, and strategic skills should clients look for in a presentation designer?",
+     "queries": [
+      "essential skills presentation designer portfolio storytelling data viz",
+      "what skills to look for hiring presentation designer",
+      "pitch deck designer key competencies software skills"
+     ],
+     "status": "done",
+     "rounds": 22,
+     "summary": "Clients hiring presentation designers should look for a triad of core competencies: technical mastery across presentation software (PowerPoint, Keynote, Google Slides, Canva) and vector tools; visual design expertise (typographic hierarchy, disciplined color systems, grid-based layouts, and white space); and strategic capabilities (narrative structuring, visual storytelling, decluttered data visu…",
+     "confidence": "high",
+     "nudged": true,
+     "gap": false
+    },
+    {
+     "id": 4,
+     "q": "What are the best practices and tips for vetting, interviewing, briefing, and hiring the right presentation designer?",
+     "queries": [
+      "how to hire presentation designer tips vetting portfolio test project",
+      "briefing a presentation designer checklist best practices",
+      "presentation design contract milestones deliverables tips"
+     ],
+     "status": "done",
+     "rounds": 13,
+     "summary": "Best practices for hiring presentation designers include defining whether you need visual polish, storytelling, or design systems; evaluating portfolios for before-and-after judgment and data slide capability; using a structured rubric across visual, technical, and storytelling criteria; conducting paid sample/test slide projects; and insisting on native editable deliverables.",
+     "confidence": "high",
+     "nudged": false,
+     "gap": false
+    }
+   ]
+  },
+  "cycle": 1
+ }
+}

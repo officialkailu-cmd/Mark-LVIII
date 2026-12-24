@@ -1,0 +1,51 @@
+{
+ "goal": "Identify global management consulting companies and provide a comprehensive, structured list suitable for export to Excel.",
+ "language": "English",
+ "complete": "A well-categorized list of major global management consulting companies (MBB, Big Four, strategy boutiques, specialized, and regional giants) with key details such as company name, headquarters location, key practice areas, and approximate size/reach, along with instructions/code or data format for saving it to an Excel file on the desktop.",
+ "subqs": [
+  {
+   "id": 1,
+   "q": "What are the top global strategy and general management consulting firms (e.g., MBB, Big Four, Tier 2, boutiques)?",
+   "queries": [
+    "top management consulting firms global list",
+    "largest strategy consulting companies list Vault 50",
+    "list of management consulting firms worldwide"
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  },
+  {
+   "id": 2,
+   "q": "What are the major boutique and specialized global management consulting firms?",
+   "queries": [
+    "top boutique management consulting firms",
+    "specialized strategy consulting boutiques list",
+    "healthcare technology operational management consulting firms"
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  },
+  {
+   "id": 3,
+   "q": "What detailed metadata (headquarters, practice areas, founding year/size) should be included in the company dataset?",
+   "queries": [
+    "Vault top consulting firms profiles HQ practice areas",
+    "list of management consulting firms HQ headquarters industry focus"
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  }
+ ]
+}

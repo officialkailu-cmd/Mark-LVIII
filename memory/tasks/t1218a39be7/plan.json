@@ -1,0 +1,63 @@
+{
+ "goal": "Recommend compatible high-end PC components (motherboard, RAM, cooler, PSU) for a build featuring an AMD Ryzen 9 9950X3D CPU and AMD Radeon RX 9000 series GPU with current market pricing, and generate an Excel spreadsheet on the desktop.",
+ "language": "English",
+ "complete": "A curated component table with specifications, current market rates (USD/INR as applicable), compatibility notes for Ryzen 9 9950X3D and RX 9000 series GPU, and confirmation of an Excel (.xlsx) file saved to the desktop.",
+ "subqs": [
+  {
+   "id": 1,
+   "q": "What are the latest status, specifications, and market pricing for the AMD Ryzen 9 9950X3D and AMD Radeon RX 9000 series GPU (e.g. RX 9070 / 9070 XT)?",
+   "queries": [
+    "AMD Ryzen 9 9950X3D price release date specs",
+    "AMD Radeon RX 9070 XT price specs release",
+    "AMD Radeon RX 9000 series launch price"
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  },
+  {
+   "id": 2,
+   "q": "What are the best recommended motherboards (X870E/X870) and DDR5 RAM kits for Ryzen 9 9950X3D and video editing / gaming with current prices?",
+   "queries": [
+    "best motherboard for Ryzen 9 9950X3D X870E price",
+    "best DDR5 RAM for Ryzen 9 9950X3D 64GB 6000MHz CL30 price"
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  },
+  {
+   "id": 3,
+   "q": "What are the recommended CPU coolers (360mm AIO) and power supplies (SMPS 850W-1000W ATX 3.0/3.1) with current market prices?",
+   "queries": [
+    "best 360mm AIO cooler for 9950X3D price Arctic Liquid Freezer III",
+    "best 1000W ATX 3.0 power supply Corsair RM1000x Shift Seasonic price"
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  },
+  {
+   "id": 4,
+   "q": "How should the spreadsheet be structured, formatted, and saved as an Excel file on the user's desktop?",
+   "queries": [
+    "python script openpyxl save excel to desktop path"
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  }
+ ]
+}

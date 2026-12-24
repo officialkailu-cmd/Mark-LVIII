@@ -1,0 +1,83 @@
+TL;DR: Upwork search supports boolean operators (AND/OR/NOT, quotes, parentheses) plus facet filters for category, budget, experience level, job type, client history and more. But several filters serious freelancers need — client spend, client rating, proposal count, already-hired — don't exist in Upwork search at all. This guide covers everything native search can do, then how to get the missing filters.
+Most freelancers type two words into Upwork search and scroll. The search bar is far more capable than that — and knowing its exact limits tells you which tools you need beyond it.
+
+## Boolean search: the full syntax
+Upwork job search supports real boolean queries:
+Operator
+Example
+Matches
+AND (implicit)
+voice agent
+Both words, anywhere
+OR
+Vapi OR Retell
+Either term
+- (NOT)
+chatbot -wordpress
+chatbot, excluding wordpress posts
+"quotes"
+"voice agent"
+Exact phrase
+( )
+("voice agent" OR Vapi) AND (n8n OR Make)
+Grouped logic
+title:
+title:automation
+Term in the job title only
+Practical patterns worth stealing:
+- Niche-stack sweep: ("Retell" OR "Vapi" OR "Bland" OR "voice agent" OR "AI receptionist") — one query covering every way clients describe your niche. Clients don't know your category's vocabulary; enumerate it for them.
+- Noise killer: append -wordpress -shopify -"data entry" (whatever your personal spam is) to every saved search.
+- Title-anchored: title:("voice agent" OR receptionist) for high-precision, low-volume alerts.
+
+## Every native facet filter (2026)
+After searching, the left rail exposes:
+- Category / specialty — the taxonomy Upwork assigns to each post
+- Experience level — Entry / Intermediate / Expert (client's self-declared expectation)
+- Job type — hourly vs fixed-price
+- Fixed budget ranges and hourly rate ranges
+- Proposal count ranges — bands like "Less than 5" / "5 to 10" (useful, coarse)
+- Client info — my previous clients , payment verified
+- Client history — no hires / 1–9 hires / 10+ hires
+- Client location — country
+- Project length — under 1 month / 1–3 / 3–6 / 6+ months
+- Hours per week — under 30 / 30+
+- Number of freelancers needed , contract-to-hire
+That's a genuinely useful set — learn it. But now look at what's not there.
+
+## The filters Upwork doesn't offer
+These are the ones that decide whether a job deserves connects, and native search can't express any of them:
+Missing filter
+Why it matters
+Client lifetime spend (e.g. ≥ $1k)
+The strongest single predictor a client actually hires and pays ( full client-reading guide )
+Client rating threshold (e.g. ≥ 4.5★)
+Screens serial bad actors with public review trails
+Exact max proposal count (e.g. ≤ 20)
+Past ~20 proposals your odds collapse; bands like "10 to 15" exist but not custom cutoffs ( why speed and crowding decide outcomes )
+Already-hired detection
+Job detail shows hires made; search won't exclude filled jobs — you can pay connects to apply to a decided job
+Client country exclude list
+Search has include-country only; excluding is often what you actually want
+Budget vs your minimum rate
+"$100 fixed" posts match your keywords just fine
+All of this data exists — it's printed on every job detail page. Upwork just doesn't let you query it.
+
+## Getting the missing filters
+Two routes:
+Route 1: DIY. Scrape job detail (an Apify actor + n8n schedule is the standard stack — full architecture here ) and apply your own predicates to the client fields before alerting yourself. Total control; real build-and-maintain cost.
+Route 2: Hosted. Upwork Scout exposes every filter in the tables above as a checkbox or threshold: min/max fixed budget and hourly rate, experience levels, project lengths, workload, max proposals, skip-already-hired, payment-verified-only, min client spend, min rating, min/max past hires, country include and exclude lists — on top of boolean keywords and category subscriptions. Then an AI layer scores whatever survives against your actual profile, 0–100 with a reason, so "matches all filters but obviously wrong for you " gets caught too. ( How AI matching works → )
+
+## A filter stack that works
+For most freelancers, this combination hits the precision/volume sweet spot:
+- Boolean query enumerating your niche's vocabulary (cast wide)
+- Exclude keywords for your personal noise
+- Budget floors at your walk-away number — not your target
+- Client floors: payment verified, ≥ $500 spend or give-new-clients-a-chance off, rating ≥ 4.5
+- Max proposals ≤ 20 and skip already-hired
+- AI threshold ~55% so near-miss keyword matches die quietly
+Wide query, hard quality gates. The opposite of what most people do (narrow query, no gates), and it surfaces jobs competitors' narrow searches never see.
+
+## Frequently asked questions
+Does Upwork support boolean search? Yes — AND, OR, minus-exclusion, quoted phrases, parentheses, and title: all work in job search.
+Can I filter by client spend or rating on Upwork? Not in native search. Those fields exist on job detail pages but aren't queryable — you need a third-party tool that reads full job data.
+Can I exclude jobs that already hired someone? Native search can't. Alert tools that parse job detail (including Upwork Scout) can skip posts where a hire was already made.

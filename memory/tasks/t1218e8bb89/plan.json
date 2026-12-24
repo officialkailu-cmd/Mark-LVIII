@@ -1,0 +1,62 @@
+{
+ "goal": "Identify how to perform daily searches on Reddit, LinkedIn, and Upwork for presentation design leads and verify email access limitations.",
+ "language": "English",
+ "complete": "A detailed explanation of how to automate or manually search Reddit, LinkedIn, and Upwork for presentation design leads within the specified time window, including specific search queries/methods, required data points (user, specific request, source), Excel logging methodology, and a clear statement regarding email access limitations as an AI researcher.",
+ "subqs": [
+  {
+   "id": 1,
+   "q": "How to effectively search Reddit for recent presentation design requests using boolean or search operators",
+   "queries": [
+    "site:reddit.com presentation design hire",
+    "site:reddit.com need presentation designer"
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  },
+  {
+   "id": 2,
+   "q": "How to search LinkedIn for posts looking for presentation design services",
+   "queries": [
+    "site:linkedin.com/posts \"presentation design\" hiring",
+    "site:linkedin.com/posts need \"presentation designer\""
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  },
+  {
+   "id": 3,
+   "q": "How to search Upwork for recent client jobs requesting presentation design",
+   "queries": [
+    "site:upwork.com/jobs presentation design",
+    "site:upwork.com presentation designer needed"
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  },
+  {
+   "id": 4,
+   "q": "AURA constraints regarding email access and local file execution (Excel)",
+   "queries": [
+    "AURA system instructions file creation email access"
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  }
+ ]
+}

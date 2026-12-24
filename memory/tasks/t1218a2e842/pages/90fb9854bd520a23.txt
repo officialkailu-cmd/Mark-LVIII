@@ -1,0 +1,110 @@
+Presentation design is the process of structuring and formatting presentations for various business contexts. It focuses on organizing content clearly and applying consistent visual design to improve readability and comprehension.
+This includes the use of structured layouts, infographics and brand-aligned visual elements to support clear communication. Presentation design helps ensure that information—whether related to a product, service or company—is delivered in a coherent and understandable format.
+This article covers:
+- What you gain
+What you gain
+- Types of presentation design services
+Types of presentation design services
+- Business applications
+Business applications
+- Automation
+Automation
+- Tools used
+Tools used
+- Engagement structure
+Engagement structure
+Presentation design services are included in all Enterprise plans. On Superside Pro, presentations are on the rate card. Admins can see the rate card in Account > Plan , and everyone can see the services you can order under Create with us on Home .
+
+## What you gain
+With structured presentation design support, you gain:
+- Clear and organized content that improves readability and comprehension
+Clear and organized content that improves readability and comprehension
+- Consistent visual execution aligned with your brand guidelines
+Consistent visual execution aligned with your brand guidelines
+- Effective communication of complex information through structured layouts and data visualization
+Effective communication of complex information through structured layouts and data visualization
+- Reusable branded templates and systems that support scalability across teams
+Reusable branded templates and systems that support scalability across teams
+- Improved cross-team alignment through well-designed internal and external presentations
+Improved cross-team alignment through well-designed internal and external presentations
+- Compatibility across presentation platforms, including Keynote, PowerPoint, Google Slides and Figma
+Compatibility across presentation platforms, including Keynote, PowerPoint, Google Slides and Figma
+
+## Types of presentation design services
+We provide presentation design support across Keynote, PowerPoint, Google Slides and Figma. Services cover both one-off presentations and scalable branded systems.
+- Custom presentation design : Transformation of existing content into engaging slides for events, pitches or internal initiatives.
+Custom presentation design : Transformation of existing content into engaging slides for events, pitches or internal initiatives.
+- Presentation templates : Fully branded slide templates designed for internal teams to customize and reuse.
+Presentation templates : Fully branded slide templates designed for internal teams to customize and reuse.
+- Pitch decks and sales presentations : Platform-specific decks designed to support sales and business development.
+Pitch decks and sales presentations : Platform-specific decks designed to support sales and business development.
+- Platform-specific presentation design : PowerPoint-specific and other platform-specific presentation builds.
+Platform-specific presentation design : PowerPoint-specific and other platform-specific presentation builds.
+- Infographics : Visual slides designed to communicate key ideas in a concise and structured format.
+Infographics : Visual slides designed to communicate key ideas in a concise and structured format.
+- Animated and 3D infographics : Infographics developed for use in presentation decks, websites and other digital environments.
+Animated and 3D infographics : Infographics developed for use in presentation decks, websites and other digital environments.
+- AI image libraries : Custom image libraries developed for presentation use and aligned with brand guidelines.
+AI image libraries : Custom image libraries developed for presentation use and aligned with brand guidelines.
+- Data visualization : Integration of data visualization tools to present complex information clearly.
+Data visualization : Integration of data visualization tools to present complex information clearly.
+- Custom illustration : Illustration developed to support storytelling within presentations.
+Custom illustration : Illustration developed to support storytelling within presentations.
+- Motion design and video integration : Motion design and video elements incorporated into presentation assets.
+Motion design and video integration : Motion design and video elements incorporated into presentation assets.
+- Motion for slides : Animation and slide transitions to enhance clarity and engagement.
+Motion for slides : Animation and slide transitions to enhance clarity and engagement.
+
+## Business applications
+Presentation assets are developed to support communication, alignment and decision-making across teams and contexts.
+- Internal communications : Executive updates, all-hands meetings, launches and organizational changes.
+Internal communications : Executive updates, all-hands meetings, launches and organizational changes.
+- Sales : Pitch decks, proposals and sales enablement materials.
+Sales : Pitch decks, proposals and sales enablement materials.
+- Marketing : Campaign presentations and quarterly planning decks to support stakeholder alignment.
+Marketing : Campaign presentations and quarterly planning decks to support stakeholder alignment.
+- Events : Keynotes, conference presentations and webinar slides.
+Events : Keynotes, conference presentations and webinar slides.
+- Investor relations : Fundraising decks, board presentations and shareholder materials.
+Investor relations : Fundraising decks, board presentations and shareholder materials.
+- Other use cases : Presentations of varying length and complexity, developed using tools aligned with team preferences.
+Other use cases : Presentations of varying length and complexity, developed using tools aligned with team preferences.
+
+## Automation
+The following automation features support efficiency and consistency:
+- Master slides : Apply consistent layout and branding across decks.
+Master slides : Apply consistent layout and branding across decks.
+- User guides : Help non-designers follow brand rules without requiring creative input each time.
+User guides : Help non-designers follow brand rules without requiring creative input each time.
+- Live Excel data integration : Auto-update charts and tables directly from spreadsheets without manual updates.
+Live Excel data integration : Auto-update charts and tables directly from spreadsheets without manual updates.
+- Image and icon libraries : Provide quick access to pre-approved assets and ensure brand consistency.
+Image and icon libraries : Provide quick access to pre-approved assets and ensure brand consistency.
+
+## Tools used
+We use various tools and software to deliver presentation templates and eBook layouts:
+- PowerPoint
+PowerPoint
+- Keynote
+Keynote
+- Google Slides
+Google Slides
+- Figma
+Figma
+- Adobe InDesign
+Adobe InDesign
+
+## Engagement structure
+We support the transition from initial content to a finalized presentation through a structured and collaborative process.
+1. Briefing : With an understanding of your brand established, we review your goals, audience and presentation use case based on the provided brief.
+2. Concepting : Depending on the scope—whether a single slide, template or full deck—we define structure, tone and design direction.
+3. Sample slides : Early slide examples are shared for review and alignment. For shorter timelines or straightforward requests, this step may be adjusted.
+4. Design : Development of the full presentation deck with attention to consistency and detail across all slides.
+5. Final delivery : Refinement and delivery of required file formats, aligned with brand guidelines and timeline requirements.
+Note that the exact process and sequence might vary depending on project scope, complexity and specific business needs.
+Curious to learn more about our presentation design services? Book a demo with our team.
+- Motion design
+- Print design
+- Packaging and merchandise design
+- Illustration design
+- Ebook and report design
