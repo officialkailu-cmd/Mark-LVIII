@@ -1,0 +1,24 @@
+Subject: Proposal for Optimized Operational Workflow
+
+Hi [Receiver Name],
+
+To further improve our efficiency and clarity in project execution, I propose we formally establish and visualize our core operational workflow. Based on the current functions within our agency, I have mapped out the inter-departmental process to streamline client delivery and internal management.
+
+Here is the proposed flowchart overview:
+
+1. **Client Intake:** Client engagement and file acknowledgement.
+2. **PRC Check:** Review and validation of client requirements by the PRC team.
+3. **Allocation:** Job allocation to specific designers/production teams by WFM.
+4. **Execution:** Completion of design tasks by designated teams (Production, Text Design, Graphic, Video, Social media).
+5. **Quality Assurance:** Verification of output by the Quality Team.
+6. **Final Delivery:** Comparative check and delivery to client by the Intake Team.
+
+Supporting teams like SEO, Marketing, Sales, and Accounts handle the background business and financial aspects.
+
+Mapping this flow will help eliminate bottlenecks and clarify responsibilities.
+
+I would appreciate the chance to discuss this with you.
+
+Best regards,
+
+[Maja/Kai]
